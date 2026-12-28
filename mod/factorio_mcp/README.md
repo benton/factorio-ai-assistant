@@ -12,6 +12,10 @@ It looks at your live factory, answers in chat, and designs blueprints. It can
 put a blueprint in your cursor or, once you agree, place it as ghosts for your
 construction bots.
 
+**It does not play the game for you.** It helps you understand the factory you
+have and improve it yourself. Until you have construction bots, it is mostly a
+way to learn the depth of the game; once you do, it becomes a design assistant too.
+
 ## This mod is one of three parts
 
 The mod does nothing visible by itself. You also need:

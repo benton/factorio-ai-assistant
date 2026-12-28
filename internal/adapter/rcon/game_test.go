@@ -221,13 +221,15 @@ func TestGoContract(t *testing.T) {
 }
 
 func TestRepeatsAchievementWarning(t *testing.T) {
-	ex := &fakeExec{replies: []string{
+	for _, warning := range []string{
+		"", // what 2.1 sends over RCON: the warning itself only shows in the game
 		"Using Lua console commands will disable achievements. Please repeat the command to proceed.",
-		`{"v":2,"ok":true,"data":{"items":{"iron-plate":3}}}`,
-	}}
-	inv, err := NewGame(ex).Inventory(context.Background(), 1)
-	if err != nil || inv.Items["iron-plate"] != 3 || len(ex.got) != 2 {
-		t.Fatalf("inv=%v err=%v calls=%d", inv, err, len(ex.got))
+	} {
+		ex := &fakeExec{replies: []string{warning, `{"v":2,"ok":true,"data":{"items":{"iron-plate":3}}}`}}
+		inv, err := NewGame(ex).Inventory(context.Background(), 1)
+		if err != nil || inv.Items["iron-plate"] != 3 || len(ex.got) != 2 || ex.got[0] != ex.got[1] {
+			t.Errorf("warning %q: inv=%v err=%v calls=%d", warning, inv, err, len(ex.got))
+		}
 	}
 }
 

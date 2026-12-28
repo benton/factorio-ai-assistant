@@ -80,8 +80,10 @@ func (g *Game) call(ctx context.Context, fn string, args any, out any) error {
 	}
 	cmd := Command(fn, argJSON)
 	reply, err := g.exec.Execute(ctx, cmd)
-	// The first Lua command in a game only warns about achievements; repeat it once.
-	if err == nil && strings.Contains(reply, "Please repeat the command") {
+	// The first Lua command in a save is not run: the game shows a warning about
+	// achievements and wants the same command again. Over RCON the reply is then
+	// empty; a command that did run always prints an envelope. Repeat it once.
+	if err == nil && (strings.TrimSpace(reply) == "" || strings.Contains(reply, "Please repeat the command")) {
 		reply, err = g.exec.Execute(ctx, cmd)
 	}
 	if err != nil {

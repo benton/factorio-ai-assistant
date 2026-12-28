@@ -10,6 +10,11 @@ answers in chat, designs blueprints, checks them with a dry run, puts them in
 the player's cursor, or, with the player's go-ahead, places them as ghosts for
 their construction bots.
 
+**What it is not:** an AI that plays Factorio for you. It is here to help you
+understand the factory you have and improve it yourself. Until you have
+construction bots, it is mostly a way to learn the depth of the game; once you
+do, it becomes a design assistant too.
+
 **[Get started](docs/getting-started.md)** · [Download](https://github.com/benton/factorio-ai-assistant/releases) · [Configure](docs/configuration.md)
 
 The game side comes as a normal mod, or travels inside the save so that players

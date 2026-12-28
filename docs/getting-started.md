@@ -19,9 +19,14 @@ Good to know first:
 - Lines addressed to the bot, and the game data it reads to answer, go to
   Anthropic under your account and count towards your plan's usage.
 
-Download the archive for your system from the releases page and unpack it. On
-macOS the programs are not notarized; if macOS blocks them, run
-`xattr -dr com.apple.quarantine <folder>`.
+Download the archive for your system from the releases page and unpack it.
+
+**On macOS, do this before the first start.** The programs are not notarized, so
+macOS blocks them and the bot starts without its Factorio tools. Allow them with:
+
+```
+xattr -dr com.apple.quarantine <the unpacked folder>
+```
 
 ## 1. Add the game side
 
@@ -89,6 +94,10 @@ runs the bot in a container that restarts with the machine.
 
 ## 4. Say hello
 
+The first time the bot connects to a save, the game shows a Lua command and says
+"Using Lua console commands will disable achievements. Please repeat the command
+to proceed." You don't need to do anything: the bot confirms it.
+
 Join the game as an admin and type:
 
 ```
@@ -116,7 +125,7 @@ Then ask Claude about your factory while you are connected to the game.
 | What you see | Likely cause |
 |---|---|
 | No reply in chat | You are not an admin, or the line does not start with the bot's name. In the bot's terminal, `/mcp` shows whether `factorio` is connected |
-| `factorio` failed to start | `FACTORIO_RCON_PASSWORD` is missing or a setting is invalid. Run `factorio-mcp` by hand: it prints the reason |
+| `factorio` failed to start | On macOS, the `xattr` step above was skipped. Otherwise `FACTORIO_RCON_PASSWORD` is missing or a setting is invalid. Run `factorio-mcp` by hand: it prints the reason |
 | "factorio_mcp mod is not loaded" | Step 1 is missing in the save that is running |
 | "mod speaks v…, server v…" | The mod and the download are from different releases; update both |
 | The game reports a duplicate `factorio_mcp` interface | The save has the injected code and the mod is enabled too, or another mod uses that name. Keep one |

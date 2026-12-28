@@ -143,6 +143,11 @@ func start() error {
 		if err == nil {
 			return nil
 		}
+		// The save is new, so the first command only triggers the game's
+		// achievements warning; the adapter must get past it by itself.
+		if errors.Is(err, rcon.ErrBadReply) {
+			return fmt.Errorf("first call on a fresh save: %w", err)
+		}
 		if state, _ := podman("inspect", "-f", "{{.State.Running}}", container); strings.TrimSpace(state) != "true" {
 			logs, _ := podman("logs", "--tail", "15", container)
 			return fmt.Errorf("container stopped: %v\n%s", err, logs)

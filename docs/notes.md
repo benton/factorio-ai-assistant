@@ -15,8 +15,9 @@ Findings from the live 2.1.25 dev server that the specs don't state.
   uses its own Source RCON client (`internal/adapter/rcon/conn.go`).
 - **Empty tables.** `helpers.table_to_json({})` emits `{}`. The Go adapter rewrites every empty
   `{}`/`[]` to null before decoding and returns empty, non-nil lists.
-- **Achievement prompt.** The first `/sc` of a session may reply only with "Please repeat the
-  command to proceed"; the adapter repeats the command once.
+- **Achievement prompt.** The first `/sc` in a save is not run. The game shows the command and
+  "Please repeat the command to proceed" in chat and sends an empty RCON reply; the adapter
+  repeats the command once.
 - **Lua tests** run in Go via gopher-lua (Lua 5.1) instead of busted, so `go test ./...` covers
   both sides. Keep mod code 5.1-compatible (no `goto`, no integer division `//`).
 - `SAVE=current scripts/devserver.sh` serves a copy of a save placed at `.dev/saves/current.zip`.
