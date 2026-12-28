@@ -1,0 +1,61 @@
+{
+ "request": {
+  "paths": [
+   "1"
+  ],
+  "detail": "summary"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "1",
+     "names": [
+      "Gears"
+     ],
+     "checksum": "b8d40298",
+     "description": "Gear line",
+     "summary": {
+      "entity_counts": {
+       "assembling-machine-1": 2,
+       "transport-belt": 1
+      },
+      "recipes": {
+       "iron-gear-wheel": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": -1,
+        "y": -1
+       },
+       "right_bottom": {
+        "x": 5,
+        "y": 3
+       }
+      },
+      "cost": [
+       {
+        "name": "assembling-machine-1",
+        "count": 2
+       },
+       {
+        "name": "transport-belt@uncommon",
+        "count": 1
+       }
+      ],
+      "tiles": {
+       "stone-path": 2
+      },
+      "snap_to_grid": {
+       "x": 4,
+       "y": 4
+      },
+      "absolute_snapping": true
+     }
+    }
+   ]
+  }
+ }
+}

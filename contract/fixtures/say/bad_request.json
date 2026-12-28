@@ -1,0 +1,2 @@
+{"request": {"text": "", "name": "Claude"},
+ "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "text must not be empty"}}}

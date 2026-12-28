@@ -1,0 +1,22 @@
+{
+ "request": {
+  "path": "1",
+  "known": {
+   "1": "54654dd5"
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "root": {
+    "path": "1",
+    "names": [
+     "Outer"
+    ],
+    "checksum": "54654dd5",
+    "unchanged": true
+   }
+  }
+ }
+}

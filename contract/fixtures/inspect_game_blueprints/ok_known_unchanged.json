@@ -1,0 +1,50 @@
+{
+ "request": {
+  "paths": [
+   "1",
+   "2"
+  ],
+  "detail": "summary",
+  "known": {
+   "1": "b8d40298"
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "1",
+     "names": [
+      "Gears"
+     ],
+     "checksum": "b8d40298",
+     "unchanged": true
+    },
+    {
+     "path": "2",
+     "names": [
+      "Belt"
+     ],
+     "checksum": "2f3e60b7",
+     "summary": {
+      "entity_counts": {
+       "transport-belt": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 1,
+        "y": 1
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

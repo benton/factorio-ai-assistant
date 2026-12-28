@@ -1,0 +1,5 @@
+{"request": {"player_index": 1, "area": {"left_top": {"x": 0, "y": 0}, "right_bottom": {"x": 32, "y": 32}}},
+ "response": {"v": 2, "ok": true, "data": {
+   "counts": {"roboport": {"normal": 1}, "beacon": {"normal": 1, "no_power": 1}},
+   "examples": {"beacon": {"no_power": [{"x": 10, "y": 2}]}},
+   "scanned": 3, "truncated": false, "uncharted": false}}}

@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "allow": [], "placement_id": 9},
+ "response": {"v": 2, "ok": false, "error": {"code": "unknown_placement", "message": "no placement 9"}}}

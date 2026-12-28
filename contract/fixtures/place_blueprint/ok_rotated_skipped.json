@@ -1,0 +1,5 @@
+{"request": {"player_index": 1, "allow": ["jolly"], "origin": {"x": 10, "y": 20}, "direction": 4,
+   "entities": [{"name": "transport-belt", "position": {"x": 0.5, "y": 0.5}},
+                {"name": "transport-belt", "position": {"x": 1.5, "y": 0.5}}]},
+ "response": {"v": 2, "ok": true, "data": {"placement_id": 1, "ghost_count": 1,
+   "skipped": [{"index": 1, "name": "transport-belt"}]}}}

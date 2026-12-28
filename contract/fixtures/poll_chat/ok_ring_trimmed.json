@@ -1,0 +1,5 @@
+{"request": {"since_id": 0, "limit": 2},
+ "response": {"v": 2, "ok": true, "data": {"last_id": 105, "messages": [
+   {"id": 6, "tick": 6, "player_index": 1, "player_name": "jolly", "admin": true, "message": "m6"},
+   {"id": 7, "tick": 7, "player_index": 1, "player_name": "jolly", "admin": true, "message": "m7"}],
+   "players_online": ["jolly", "bob"]}}}

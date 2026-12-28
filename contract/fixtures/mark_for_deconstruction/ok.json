@@ -1,0 +1,6 @@
+{"request": {"player_index": 1, "allow": [], "entities": [{"name": "assembling-machine-2", "position": {"x": 1.5, "y": 1.5}}, {"name": "assembling-machine-2", "position": {"x": 5.5, "y": 1.5}}, {"name": "assembling-machine-2", "position": {"x": 9.5, "y": 1.5}}, {"name": "assembling-machine-2", "position": {"x": 13.5, "y": 1.5}}, {"name": "character", "position": {"x": 20, "y": 20}}]},
+ "response": {"v": 2, "ok": true, "data": {"marked": 1, "skipped": [
+   {"index": 1, "reason": "other_force"},
+   {"index": 2, "reason": "not_found"},
+   {"index": 3, "reason": "already_marked"},
+   {"index": 4, "reason": "not_minable"}]}}}

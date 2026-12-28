@@ -1,0 +1,3024 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "small-electric-pole",
+   "position": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "network_id": 6,
+   "signals": {},
+   "members": [
+    {
+     "unit_number": 1,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 2,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 3,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 4,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 5,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 6,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 7,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 8,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 9,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 10,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 11,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 12,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 13,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 14,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 15,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 16,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 17,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 18,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 19,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 20,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 21,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 22,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 23,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 24,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 25,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 26,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 27,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 28,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 29,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 30,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 0.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 31,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 32,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 33,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 34,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 35,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 36,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 37,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 38,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 39,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 40,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 41,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 42,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 43,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 44,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 45,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 46,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 47,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 48,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 49,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 50,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 51,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 52,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 53,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 54,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 55,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 56,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 57,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 58,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 59,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 60,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 1.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 61,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 62,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 63,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 64,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 65,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 66,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 67,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 68,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 69,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 70,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 71,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 72,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 73,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 74,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 75,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 76,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 77,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 78,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 79,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 80,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 81,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 82,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 83,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 84,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 85,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 86,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 87,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 88,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 89,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 90,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 2.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 91,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 92,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 93,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 94,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 95,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 96,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 97,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 98,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 99,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 100,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 101,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 102,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 103,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 104,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 105,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 106,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 107,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 108,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 109,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 110,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 111,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 112,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 113,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 114,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 115,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 116,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 117,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 118,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 119,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 120,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 3.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 121,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 122,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 123,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 124,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 125,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 126,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 127,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 128,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 129,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 130,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 131,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 132,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 133,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 134,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 135,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 136,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 137,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 138,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 139,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 140,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 141,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 142,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 143,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 144,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 145,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 146,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 147,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 148,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 149,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 150,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 4.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 151,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 152,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 153,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 154,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 155,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 156,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 157,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 158,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 159,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 160,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 161,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 162,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 163,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 164,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 165,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 166,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 167,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 168,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 169,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 170,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 171,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 172,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 173,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 174,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 175,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 176,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 177,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 178,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 179,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 180,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 5.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 181,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 182,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 183,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 184,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 185,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 186,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 187,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 188,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 189,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 190,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 191,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 192,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 193,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 194,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 195,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 196,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 197,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 198,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 199,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 200,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 201,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 202,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 203,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 204,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 205,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 206,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 207,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 208,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 209,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 210,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 6.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 211,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 212,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 213,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 214,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 215,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 216,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 217,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 218,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 219,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 220,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 221,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 222,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 223,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 224,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 225,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 226,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 227,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 228,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 229,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 230,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 231,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 232,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 233,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 234,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 235,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 236,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 237,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 238,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 239,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 240,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 7.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 241,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 242,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 243,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 244,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 245,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 246,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 247,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 248,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 249,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 250,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 251,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 252,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 253,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 254,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 255,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 256,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 257,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 258,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 259,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 260,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 261,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 262,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 263,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 264,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 265,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 266,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 267,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 268,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 269,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 270,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 8.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 271,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 0.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 272,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 1.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 273,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 274,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 3.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 275,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 276,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 5.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 277,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 278,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 7.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 279,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 8.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 280,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 9.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 281,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 10.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 282,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 11.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 283,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 12.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 284,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 13.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 285,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 14.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 286,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 15.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 287,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 16.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 288,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 17.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 289,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 18.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 290,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 19.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 291,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 20.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 292,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 21.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 293,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 22.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 294,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 23.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 295,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 24.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 296,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 25.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 297,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 26.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 298,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 27.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 299,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 28.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 300,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 29.5,
+      "y": 9.5
+     },
+     "connector": "circuit_red"
+    }
+   ],
+   "truncated": true
+  }
+ }
+}

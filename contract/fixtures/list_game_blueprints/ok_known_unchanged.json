@@ -1,0 +1,47 @@
+{
+ "request": {
+  "known": {
+   "1": "5c84fcd4",
+   "2": "deadbeef",
+   "2/1": "bbf540a6"
+  }
+ },
+ "response": {
+  "data": {
+   "root": {
+    "checksum": "4aee1650",
+    "child_count": 2,
+    "children": [
+     {
+      "checksum": "5c84fcd4",
+      "path": "1",
+      "unchanged": true
+     },
+     {
+      "checksum": "12316a0b",
+      "child_count": 2,
+      "children": [
+       {
+        "checksum": "bbf540a6",
+        "path": "2/1",
+        "unchanged": true
+       },
+       {
+        "checksum": "89538427",
+        "label": "Trees",
+        "path": "2/2",
+        "type": "deconstruction"
+       }
+      ],
+      "label": "Rails",
+      "path": "2",
+      "type": "book"
+     }
+    ],
+    "path": ""
+   }
+  },
+  "ok": true,
+  "v": 2
+ }
+}

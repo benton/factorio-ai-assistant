@@ -1,0 +1,106 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "decider-combinator",
+    "position": {
+     "x": 2,
+     "y": 6
+    }
+   },
+   {
+    "name": "bulk-inserter",
+    "position": {
+     "x": 4,
+     "y": 6
+    }
+   },
+   {
+    "name": "assembling-machine-3",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "name": "constant-combinator",
+    "position": {
+     "x": 6,
+     "y": 6
+    }
+   },
+   {
+    "name": "requester-chest",
+    "position": {
+     "x": 8,
+     "y": 6
+    }
+   }
+  ],
+  "include": [
+   "settings"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 11,
+     "name": "decider-combinator",
+     "type": "decider-combinator",
+     "position": {
+      "x": 2,
+      "y": 6
+     },
+     "settings": "decider: signal-each < 80 → signal-each=1"
+    },
+    {
+     "unit_number": 12,
+     "name": "bulk-inserter",
+     "type": "inserter",
+     "position": {
+      "x": 4,
+      "y": 6
+     },
+     "settings": "filters: pentapod-egg; enabled if pentapod-egg > 50"
+    },
+    {
+     "unit_number": 13,
+     "name": "assembling-machine-3",
+     "type": "assembling-machine",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "settings": "recipe: copper-cable@rare; modules: productivity-module-2×4"
+    },
+    {
+     "unit_number": 14,
+     "name": "constant-combinator",
+     "type": "constant-combinator",
+     "position": {
+      "x": 6,
+      "y": 6
+     },
+     "settings": "constant: iron-plate@rare=50 from nauvis"
+    },
+    {
+     "unit_number": 15,
+     "name": "requester-chest",
+     "type": "logistic-container",
+     "position": {
+      "x": 8,
+      "y": 6
+     },
+     "settings": "requests: nutrients=50 from gleba; enabled if nutrients < 20"
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

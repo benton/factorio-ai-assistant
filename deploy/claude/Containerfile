@@ -1,0 +1,24 @@
+# Bot container: an interactive Claude Code session (in tmux) that receives
+# Factorio chat as channel events from factorio-mcp, its stdio MCP server.
+# Build from the repo root:  docker build -f deploy/claude/Containerfile -t factorio-claude .
+FROM docker.io/library/golang:1.26 AS build
+WORKDIR /src
+COPY . .
+RUN CGO_ENABLED=0 go build -mod=vendor -trimpath -o /out/ ./cmd/factorio-mcp ./cmd/fmcp-softmod ./cmd/fmcp-rcon ./cmd/fmcp-exporter
+
+FROM docker.io/library/node:24-slim
+RUN apt-get update && apt-get install -y --no-install-recommends tmux ca-certificates tini \
+ && rm -rf /var/lib/apt/lists/* \
+ && npm install -g @anthropic-ai/claude-code \
+ && useradd -u 10001 -m -d /home/bot -s /bin/bash bot
+# fmcp-softmod and fmcp-rcon are for the release script on the host, fmcp-exporter for
+# factorio-exporter.service (all through docker run --entrypoint).
+COPY --from=build /out/ /usr/local/bin/
+COPY deploy/claude/bot /bot
+COPY deploy/claude/bot-prompt.md /etc/factorio-bot/prompt.md
+COPY deploy/claude/entrypoint.sh /usr/local/bin/entrypoint.sh
+RUN chown -R bot:bot /bot && chmod 755 /usr/local/bin/entrypoint.sh
+USER bot
+WORKDIR /bot
+ENV TERM=xterm-256color LANG=C.UTF-8
+ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/entrypoint.sh"]

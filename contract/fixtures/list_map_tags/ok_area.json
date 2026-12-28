@@ -1,0 +1,1 @@
+{"request":{"player_index":1,"area":{"left_top":{"x":0,"y":0},"right_bottom":{"x":10,"y":10}}},"response":{"v":2,"ok":true,"data":{"tags":[{"tag_number":1,"position":{"x":1,"y":1},"icon":"virtual:signal-A"},{"tag_number":2,"position":{"x":2,"y":2},"text":"Iron Mine","icon":"iron-ore","last_user":"alice"}],"truncated":false}}}

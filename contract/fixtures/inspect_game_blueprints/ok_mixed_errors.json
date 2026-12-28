@@ -1,0 +1,61 @@
+{
+ "request": {
+  "paths": [
+   "1"
+  ],
+  "detail": "summary"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "1/1",
+     "names": [
+      "Mixed",
+      "Real"
+     ],
+     "checksum": "2f45a54a",
+     "summary": {
+      "entity_counts": {
+       "transport-belt": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 1,
+        "y": 1
+       }
+      }
+     }
+    },
+    {
+     "path": "1/2",
+     "names": [
+      "Mixed",
+      "Hidden"
+     ],
+     "error": {
+      "code": "record_preview",
+      "message": "<any>"
+     }
+    },
+    {
+     "path": "1/3",
+     "names": [
+      "Mixed",
+      "Upgrade"
+     ],
+     "error": {
+      "code": "bad_request",
+      "message": "<any>"
+     }
+    }
+   ]
+  }
+ }
+}

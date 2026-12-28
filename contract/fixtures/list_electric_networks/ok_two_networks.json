@@ -1,0 +1,88 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 64,
+    "y": 64
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "networks": [
+    {
+     "network_id": 1,
+     "poles": 2,
+     "bounds": {
+      "left_top": {
+       "x": 1,
+       "y": 1
+      },
+      "right_bottom": {
+       "x": 10,
+       "y": 1
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 1,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 1,
+        "y": 1
+       }
+      },
+      {
+       "unit_number": 2,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10,
+        "y": 1
+       }
+      }
+     ],
+     "production_kw": 120,
+     "consumption_kw": 90
+    },
+    {
+     "network_id": 2,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 40,
+       "y": 40
+      },
+      "right_bottom": {
+       "x": 40,
+       "y": 40
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 3,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 40,
+        "y": 40
+       }
+      }
+     ],
+     "production_kw": 30,
+     "consumption_kw": 0
+    }
+   ],
+   "truncated": false,
+   "uncharted": false
+  }
+ }
+}

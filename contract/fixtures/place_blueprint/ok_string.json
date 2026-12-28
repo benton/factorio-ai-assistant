@@ -1,0 +1,1 @@
+{"request": {"player_index": 1, "allow": [], "origin": {"x": -231.3, "y": -598.7}, "blueprint_string": "BP:smelter"}, "response": {"v": 2, "ok": true, "data": {"placement_id": 1, "ghost_count": 2, "skipped": []}}}

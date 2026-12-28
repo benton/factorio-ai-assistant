@@ -1,0 +1,114 @@
+#!/bin/sh
+# Roll out a tagged Factorio AI Assistant release on the game host. Sole entry point for
+# the factorio-ai-bot-deploy user (SSH forced command + one sudoers rule).
+#
+# 1. Pull the release image and tag it factorio-claude:latest.
+#    factorio-exporter (if installed) is restarted on the new image at once.
+# 2. If the newest save's soft-mod differs from the release, warn players,
+#    stop the game (it saves), back the save up, inject, start, and wait for
+#    the soft-mod to answer over RCON. Otherwise leave the game alone.
+# 3. Either way, last: restart the bot (factorio-claude unit, if installed) on
+#    the new image and wait up to ~120 s for it to be ready (container up,
+#    factorio-mcp running, development-channels prompt confirmed by the
+#    entrypoint). Not ready in time is a warning; no container is a failure.
+set -eu
+
+TAG="${1:-}"
+if ! printf '%s' "$TAG" | grep -Eq '^v[0-9A-Za-z._-]{1,64}$'; then
+  echo "usage: factorio-ai-bot-release <tag>  (tag must match ^v[0-9A-Za-z._-]{1,64}$)" >&2
+  exit 64
+fi
+
+# Site settings (root-owned): IMAGE_REPO is required, the rest have defaults.
+CONFIG=/etc/default/factorio-ai-bot-release
+# shellcheck source=/dev/null
+[ -f "$CONFIG" ] && . "$CONFIG"
+: "${IMAGE_REPO:?set IMAGE_REPO (e.g. registry.example.com/you/factorio-ai-bot) in $CONFIG}"
+SAVES=${SAVES:-/srv/factorio/saves}
+TEMP=${TEMP:-/srv/factorio/temp}
+GAME_LOG=${GAME_LOG:-/srv/factorio/factorio-current.log}
+GAME_UNIT=${GAME_UNIT:-factorio}
+BOTENV=${BOTENV:-/srv/factorio-claude/bot.env} # has FACTORIO_RCON_PASSWORD; --env-file keeps it out of ps
+IMAGE=$IMAGE_REPO:$TAG
+
+# tool <binary> <args...>: run one of the release's tools as root, host network.
+tool() {
+  bin=$1; shift
+  docker run --rm --user 0 --net host --env-file "$BOTENV" -e FACTORIO_RCON_ADDR=127.0.0.1:27015 \
+    -v "$SAVES:/saves" -v "$TEMP:/temp" --entrypoint "$bin" "$IMAGE" "$@"
+}
+newest() { ls -t "$SAVES"/*.zip | head -n 1; }
+
+docker pull -q "$IMAGE"
+docker tag "$IMAGE" factorio-claude:latest
+echo "bot image staged: factorio-claude:latest = $TAG"
+if systemctl cat factorio-exporter >/dev/null 2>&1; then
+  systemctl restart factorio-exporter
+  echo "factorio-exporter restarted on $TAG"
+fi
+
+# restart_bot: restart the bot on the staged image and wait for it to be ready.
+restart_bot() {
+  systemctl cat factorio-claude >/dev/null 2>&1 || return 0
+  systemctl restart factorio-claude
+  echo "factorio-claude restarted on $TAG; waiting for the bot"
+  j=0
+  running=0
+  while [ "$j" -lt 24 ]; do
+    if [ "$(docker inspect -f '{{.State.Running}}' factorio-claude 2>/dev/null || true)" = true ]; then
+      running=1
+      if docker exec factorio-claude sh -c 'for p in /proc/[0-9]*; do readlink "$p/exe"; done' 2>/dev/null | grep -q '/factorio-mcp$'; then
+        pane=$(docker exec factorio-claude tmux capture-pane -p -t bot 2>/dev/null || true)
+        if ! printf '%s\n' "$pane" | grep -q 'WARNING: Loading development channels'; then
+          echo "bot ready on $TAG"
+          return 0
+        fi
+      fi
+    fi
+    j=$((j + 1))
+    sleep 5
+  done
+  if [ "$running" -eq 0 ]; then
+    echo "factorio-claude container is not running after restart; see: journalctl -u factorio-claude" >&2
+    exit 1
+  fi
+  echo "WARNING: bot not ready after 2 minutes (factorio-mcp not running or channels prompt unconfirmed); release itself succeeded. Attach and check: docker exec -it factorio-claude tmux attach -t bot" >&2
+}
+
+SAVE=$(newest)
+if tool fmcp-softmod check "/saves/$(basename "$SAVE")"; then
+  echo "soft-mod in $(basename "$SAVE") is current; game not restarted"
+  restart_bot
+  echo "deployed $TAG"
+  exit 0
+fi
+
+ONLINE=$(tool fmcp-rcon '/sc rcon.print(#game.connected_players)' 2>/dev/null | tr -dc 0-9)
+if [ "${ONLINE:-0}" -gt 0 ]; then
+  tool fmcp-rcon '/sc game.print("[Server] Restarting in 30 seconds for a BuildBot update. Back in a minute!")' >/dev/null || true
+  sleep 30
+fi
+
+systemctl stop "$GAME_UNIT"
+SAVE=$(newest) # the shutdown save
+NAME=$(basename "$SAVE")
+BACKUP="$TEMP/${NAME%.zip}-pre-$TAG-$(date +%Y%m%d-%H%M%S).zip"
+cp -p "$SAVE" "$BACKUP"
+echo "backed up $NAME to $BACKUP"
+tool fmcp-softmod inject "/saves/$NAME" -o /temp/fmcp-inject.zip
+mv "$TEMP/fmcp-inject.zip" "$SAVE"
+systemctl start "$GAME_UNIT"
+
+i=0
+until tool fmcp-rcon '/sc rcon.print(remote.call("factorio_mcp","poll_chat","{\"after\":0}"))' 2>/dev/null | grep -q '"ok":true'; do
+  i=$((i + 1))
+  if [ "$i" -ge 36 ]; then
+    echo "soft-mod not answering after 3 minutes; restore with: systemctl stop $GAME_UNIT; cp -p '$BACKUP' '$SAVE'; systemctl start $GAME_UNIT" >&2
+    tail -n 30 "$GAME_LOG" >&2
+    exit 1
+  fi
+  sleep 5
+done
+echo "soft-mod updated in $NAME; game running"
+restart_bot
+echo "deployed $TAG"

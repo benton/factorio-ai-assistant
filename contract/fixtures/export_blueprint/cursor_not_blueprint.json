@@ -1,0 +1,1 @@
+{"request": {"player_index": 1, "cursor": true}, "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "cursor holds iron-plate, not a blueprint or book"}}}

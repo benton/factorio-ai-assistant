@@ -1,0 +1,3 @@
+{"request": {"player_index": 1, "allow": ["jolly"], "origin": {"x": 0, "y": 0},
+   "entities": [{"name": "transport-belt", "position": {"x": 0.5, "y": 0.5}}]},
+ "response": {"v": 2, "ok": false, "error": {"code": "not_allowed", "message": "player bob may not place blueprints"}}}

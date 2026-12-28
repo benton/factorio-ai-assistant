@@ -1,0 +1,14 @@
+{
+ "request": {
+  "player_index": 1,
+  "state": "stuck"
+ },
+ "response": {
+  "error": {
+   "code": "bad_request",
+   "message": "unknown state \"stuck\"; use arrive_signal, arrive_station, destination_full, manual_control, manual_control_stop, no_path, no_schedule, on_the_path, path_lost, wait_signal, wait_station"
+  },
+  "ok": false,
+  "v": 2
+ }
+}

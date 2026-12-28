@@ -1,0 +1,5 @@
+{"request": {"player_index": 1, "area": {"left_top": {"x": 0, "y": 0}, "right_bottom": {"x": 10, "y": 10}}, "limit": 2},
+ "response": {"v": 2, "ok": true, "data": {"entities": [
+   {"unit_number": 11, "name": "transport-belt", "type": "transport-belt", "position": {"x": 0.5, "y": 0.5}, "direction": 4},
+   {"unit_number": 12, "name": "transport-belt", "type": "transport-belt", "position": {"x": 1.5, "y": 0.5}, "direction": 4}],
+   "truncated": true, "uncharted": false}}}

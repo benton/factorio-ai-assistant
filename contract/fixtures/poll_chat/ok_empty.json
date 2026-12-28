@@ -1,0 +1,3 @@
+{"request": {"since_id": 0},
+ "response": {"v": 2, "ok": true, "data": {"last_id": 0, "messages": [],
+   "players_online": ["jolly", "bob"]}}}

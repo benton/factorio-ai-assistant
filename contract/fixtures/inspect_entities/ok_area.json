@@ -1,0 +1,51 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 32,
+    "y": 32
+   }
+  },
+  "name": "assembling-machine-2",
+  "limit": 2,
+  "include": [
+   "status"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "assembling-machine-2",
+     "type": "assembling-machine",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "status": "working"
+    },
+    {
+     "unit_number": 2,
+     "name": "assembling-machine-2",
+     "type": "assembling-machine",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "status": "no_power"
+    }
+   ],
+   "truncated": true,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

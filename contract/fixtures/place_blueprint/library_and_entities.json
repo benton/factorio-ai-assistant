@@ -1,0 +1,28 @@
+{
+ "request": {
+  "player_index": 1,
+  "allow": [],
+  "origin": {
+   "x": 0,
+   "y": 0
+  },
+  "library_path": "2",
+  "entities": [
+   {
+    "name": "transport-belt",
+    "position": {
+     "x": 0.5,
+     "y": 0.5
+    }
+   }
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "<any>"
+  }
+ }
+}

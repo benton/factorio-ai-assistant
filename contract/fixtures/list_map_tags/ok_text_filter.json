@@ -1,0 +1,1 @@
+{"request":{"player_index":1,"text":"MINE"},"response":{"v":2,"ok":true,"data":{"tags":[{"tag_number":2,"position":{"x":2,"y":2},"text":"Iron Mine","icon":"iron-ore","last_user":"alice"}],"truncated":false}}}

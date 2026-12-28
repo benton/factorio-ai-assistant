@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "origin": {"x": 100, "y": -40}, "entities": [{"name": "not-a-thing", "position": {"x": 0.5, "y": 0.5}}]},
+ "response": {"v": 2, "ok": true, "data": {"results": [{"index": 0, "placeable": false, "reason": "unknown_entity"}], "missing_items": {}}}}

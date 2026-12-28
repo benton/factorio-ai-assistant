@@ -1,0 +1,33 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "iron-chest",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "signals": {},
+   "members": [
+    {
+     "unit_number": 1,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

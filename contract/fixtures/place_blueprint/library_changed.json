@@ -1,0 +1,20 @@
+{
+ "request": {
+  "player_index": 1,
+  "allow": [],
+  "origin": {
+   "x": 0,
+   "y": 0
+  },
+  "library_path": "2",
+  "expected_checksum": "00000000"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "record_changed",
+   "message": "<any>"
+  }
+ }
+}

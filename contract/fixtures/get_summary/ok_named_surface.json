@@ -1,0 +1,3 @@
+{"request": {"player_index": 1, "surface": "vulcanus"},
+ "response": {"v": 2, "ok": true, "data": {
+   "surface": "vulcanus", "research": {"progress": 0, "queue": []}, "power": [], "production": []}}}

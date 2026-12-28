@@ -1,0 +1,36 @@
+{
+ "request": {
+  "player_index": 1,
+  "allow": [
+   "jolly"
+  ],
+  "origin": {
+   "x": 10,
+   "y": 20
+  },
+  "direction": 4,
+  "library_path": "2",
+  "expected_checksum": "5c84fcd4"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "placement_id": 1,
+   "ghost_count": 1,
+   "skipped": [
+    {
+     "name": "transport-belt",
+     "count": 1
+    }
+   ],
+   "source": {
+    "path": "2",
+    "names": [
+     "Smelter"
+    ],
+    "checksum": "5c84fcd4"
+   }
+  }
+ }
+}

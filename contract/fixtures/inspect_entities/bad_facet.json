@@ -1,0 +1,25 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "assembling-machine-2",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "x"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "unknown facet \"x\"; use status, recipe, inventories, fluids, circuit, power, train, settings"
+  }
+ }
+}

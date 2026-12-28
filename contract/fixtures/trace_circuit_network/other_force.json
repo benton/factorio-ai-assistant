@@ -1,0 +1,21 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "arithmetic-combinator",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "entity belongs to another force"
+  }
+ }
+}

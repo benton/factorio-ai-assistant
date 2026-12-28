@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "origin": {"x": 100, "y": -40}, "entities": [{"name": "transport-belt", "position": {"x": 0.5, "y": 0.5}, "direction": 4}, {"name": "transport-belt", "position": {"x": 1.5, "y": 0.5}, "direction": 4}]},
+ "response": {"v": 2, "ok": true, "data": {"results": [{"index": 0, "placeable": true}, {"index": 1, "placeable": true}], "missing_items": {"transport-belt": 1}}}}

@@ -1,0 +1,21 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "constant-combinator",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "copper"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "wire must be \"red\" or \"green\""
+  }
+ }
+}

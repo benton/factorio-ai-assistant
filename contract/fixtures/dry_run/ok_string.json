@@ -1,0 +1,1 @@
+{"request": {"player_index": 1, "origin": {"x": 100, "y": -40}, "blueprint_string": "BP:belts"}, "response": {"v": 2, "ok": true, "data": {"total": 2, "placeable_count": 2, "missing_items": {}}}}

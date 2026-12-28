@@ -1,0 +1,57 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 32,
+    "y": 32
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "counts": {
+    "assembling-machine-2": {
+     "working": 2,
+     "item_ingredient_shortage": 1
+    },
+    "electric-mining-drill": {
+     "no_power": 1
+    }
+   },
+   "examples": {
+    "assembling-machine-2": {
+     "item_ingredient_shortage": [
+      {
+       "x": 10,
+       "y": 2
+      }
+     ]
+    },
+    "electric-mining-drill": {
+     "no_power": [
+      {
+       "x": 14,
+       "y": 2
+      }
+     ]
+    }
+   },
+   "recipes": {
+    "assembling-machine-2": {
+     "iron-gear-wheel": 2,
+     "electronic-circuit@rare": 1
+    }
+   },
+   "scanned": 4,
+   "truncated": false,
+   "uncharted": false
+  }
+ }
+}

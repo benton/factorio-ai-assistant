@@ -1,0 +1,17 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "position": {
+    "x": 3.5,
+    "y": 4.5
+   },
+   "surface": "nauvis",
+   "networks": {}
+  }
+ }
+}

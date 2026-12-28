@@ -1,0 +1,46 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "arithmetic-combinator",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "network_id": 12,
+   "signals": {
+    "copper-plate": 5
+   },
+   "members": [
+    {
+     "unit_number": 1,
+     "name": "arithmetic-combinator",
+     "type": "arithmetic-combinator",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "connector": "combinator_output_red"
+    },
+    {
+     "unit_number": 2,
+     "name": "inserter",
+     "type": "inserter",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

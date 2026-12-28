@@ -1,0 +1,2 @@
+{"request": {"player_index": 1},
+ "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "area is required"}}}

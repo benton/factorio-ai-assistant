@@ -1,0 +1,20 @@
+{
+ "request": {
+  "player_index": 1,
+  "library_path": "2"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entity_count": 2,
+   "source": {
+    "path": "2",
+    "names": [
+     "Smelter"
+    ],
+    "checksum": "5c84fcd4"
+   }
+  }
+ }
+}

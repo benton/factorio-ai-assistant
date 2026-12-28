@@ -1,0 +1,54 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "small-electric-pole",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "network_id": 8,
+   "signals": {},
+   "members": [
+    {
+     "unit_number": 1,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 2,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    },
+    {
+     "unit_number": 3,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "request": {
+  "paths": [
+   "1"
+  ],
+  "detail": "full",
+  "limit": 2,
+  "offset": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "1",
+     "names": [
+      "Gears"
+     ],
+     "checksum": "b8d40298",
+     "total": 3,
+     "entities": [
+      {
+       "entity_number": 2,
+       "name": "assembling-machine-1",
+       "position": {
+        "x": 3.5,
+        "y": 0.5
+       }
+      },
+      {
+       "entity_number": 3,
+       "name": "transport-belt",
+       "position": {
+        "x": 0.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "summary": {
+      "entity_counts": {
+       "assembling-machine-1": 2,
+       "transport-belt": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": -1,
+        "y": -1
+       },
+       "right_bottom": {
+        "x": 5,
+        "y": 3
+       }
+      },
+      "recipes": {
+       "iron-gear-wheel": 1
+      }
+     }
+    }
+   ]
+  }
+ }
+}

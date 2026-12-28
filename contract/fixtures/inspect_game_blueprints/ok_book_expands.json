@@ -1,0 +1,63 @@
+{
+ "request": {
+  "paths": [
+   "2"
+  ],
+  "detail": "summary"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "2/1",
+     "names": [
+      "Pack",
+      "One"
+     ],
+     "checksum": "75233d3a",
+     "summary": {
+      "entity_counts": {
+       "transport-belt": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 1,
+        "y": 1
+       }
+      }
+     }
+    },
+    {
+     "path": "2/2/2",
+     "names": [
+      "Pack",
+      "Sub",
+      "Two"
+     ],
+     "checksum": "75235120",
+     "summary": {
+      "entity_counts": {
+       "transport-belt": 1
+      },
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 1,
+        "y": 1
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

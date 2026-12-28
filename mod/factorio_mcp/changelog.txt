@@ -1,0 +1,11 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.5.0
+  Features:
+    - First public release.
+    - Talk to the bot in game chat; it answers from your live factory.
+    - Diagnose power, production, trains, idle machines and circuit networks.
+    - Design blueprints, or derive new ones from the Game blueprints library.
+    - Take a blueprint in your cursor, or have it placed as ghosts once you confirm.
+  Info:
+    - Needs the factorio-mcp companion program and Claude Code. See the homepage.
+    - Connecting the bot to a save turns off achievements for it.

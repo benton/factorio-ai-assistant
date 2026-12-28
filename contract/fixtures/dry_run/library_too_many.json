@@ -1,0 +1,18 @@
+{
+ "request": {
+  "player_index": 1,
+  "origin": {
+   "x": 0,
+   "y": 0
+  },
+  "library_path": "2"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "blueprint has 5001 entities, more than 5000"
+  }
+ }
+}

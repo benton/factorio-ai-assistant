@@ -1,0 +1,44 @@
+{
+ "request": {
+  "player_index": 1,
+  "station": "Iron Pickup"
+ },
+ "response": {
+  "data": {
+   "trains": [
+    {
+     "cargo": {
+      "copper-plate@rare": 5,
+      "iron-ore": 4000
+     },
+     "cargo_wagons": 2,
+     "fluid_wagons": 0,
+     "fluids": {
+      "water": 250.5
+     },
+     "id": 1,
+     "locomotives": 1,
+     "manual_mode": false,
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "schedule": {
+      "current": 2,
+      "stations": [
+       "Iron Pickup",
+       "Iron Drop",
+       "(rail)"
+      ]
+     },
+     "speed": 0,
+     "state": "wait_station",
+     "station": "Iron Drop"
+    }
+   ],
+   "truncated": false
+  },
+  "ok": true,
+  "v": 2
+ }
+}

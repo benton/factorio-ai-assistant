@@ -1,0 +1,22 @@
+# Prometheus exporter for the Factorio server (fmcp-exporter from the bot
+# image). Independent of the bot session and of factorio.service: it keeps
+# serving factorio_up 0 while the game is down and reconnects when it is back.
+# The release script restarts it after staging a new image.
+[Unit]
+Description=Factorio Prometheus exporter (fmcp-exporter)
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Restart=always
+RestartSec=10
+ExecStartPre=-/usr/bin/docker rm -f factorio-exporter
+ExecStart=/usr/bin/docker run --rm --name factorio-exporter --net host \
+  --env-file /srv/factorio-claude/bot.env \
+  -e FACTORIO_RCON_ADDR=127.0.0.1:27015 \
+  --entrypoint fmcp-exporter \
+  factorio-claude:latest
+ExecStop=/usr/bin/docker stop -t 10 factorio-exporter
+
+[Install]
+WantedBy=multi-user.target

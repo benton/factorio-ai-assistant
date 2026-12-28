@@ -1,0 +1,35 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "gun-turret",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "gun-turret",
+     "type": "ammo-turret",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "force": "enemy"
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

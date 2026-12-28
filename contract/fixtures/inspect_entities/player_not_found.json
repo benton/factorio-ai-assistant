@@ -1,0 +1,22 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "assembling-machine-2",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "player_not_found",
+   "message": "no connected player 1"
+  }
+ }
+}

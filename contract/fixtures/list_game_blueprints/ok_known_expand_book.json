@@ -1,0 +1,41 @@
+{
+ "request": {
+  "path": "1",
+  "depth": 1,
+  "known": {
+   "1": "54654dd5"
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "root": {
+    "path": "1",
+    "type": "book",
+    "label": "Outer",
+    "child_count": 2,
+    "partial": true,
+    "names": [
+     "Outer"
+    ],
+    "children": [
+     {
+      "path": "1/1",
+      "type": "book",
+      "label": "Inner",
+      "child_count": 1,
+      "partial": true
+     },
+     {
+      "path": "1/2",
+      "type": "blueprint",
+      "label": "Top",
+      "checksum": "75235029",
+      "entities": 1
+     }
+    ]
+   }
+  }
+ }
+}

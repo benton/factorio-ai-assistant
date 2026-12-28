@@ -1,0 +1,522 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 1,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 3,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 4,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 5,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 6,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 7,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 8,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 9,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 10,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 11,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 12,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 13,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 14,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 15,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 16,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 17,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 18,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 19,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 20,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 21,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "circuit"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 1,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 101
+     }
+    },
+    {
+     "unit_number": 2,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 102
+     }
+    },
+    {
+     "unit_number": 3,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 3,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 103
+     }
+    },
+    {
+     "unit_number": 4,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 4,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 104
+     }
+    },
+    {
+     "unit_number": 5,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 5,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 105
+     }
+    },
+    {
+     "unit_number": 6,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 106
+     }
+    },
+    {
+     "unit_number": 7,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 7,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 107
+     }
+    },
+    {
+     "unit_number": 8,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 8,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 108
+     }
+    },
+    {
+     "unit_number": 9,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 9,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 109
+     }
+    },
+    {
+     "unit_number": 10,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 10,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 110
+     }
+    },
+    {
+     "unit_number": 11,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 11,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 111
+     }
+    },
+    {
+     "unit_number": 12,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 12,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 112
+     }
+    },
+    {
+     "unit_number": 13,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 13,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 113
+     }
+    },
+    {
+     "unit_number": 14,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 14,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 114
+     }
+    },
+    {
+     "unit_number": 15,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 15,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 115
+     }
+    },
+    {
+     "unit_number": 16,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 16,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 116
+     }
+    },
+    {
+     "unit_number": 17,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 17,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 117
+     }
+    },
+    {
+     "unit_number": 18,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 18,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 118
+     }
+    },
+    {
+     "unit_number": 19,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 19,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 119
+     }
+    },
+    {
+     "unit_number": 20,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 20,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 120
+     }
+    },
+    {
+     "unit_number": 21,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 21,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 121
+     }
+    }
+   ],
+   "networks": {
+    "101": {
+     "signals": {
+      "iron-plate": 1
+     }
+    },
+    "102": {
+     "signals": {
+      "iron-plate": 2
+     }
+    },
+    "103": {
+     "signals": {
+      "iron-plate": 3
+     }
+    },
+    "104": {
+     "signals": {
+      "iron-plate": 4
+     }
+    },
+    "105": {
+     "signals": {
+      "iron-plate": 5
+     }
+    },
+    "106": {
+     "signals": {
+      "iron-plate": 6
+     }
+    },
+    "107": {
+     "signals": {
+      "iron-plate": 7
+     }
+    },
+    "108": {
+     "signals": {
+      "iron-plate": 8
+     }
+    },
+    "109": {
+     "signals": {
+      "iron-plate": 9
+     }
+    },
+    "110": {
+     "signals": {
+      "iron-plate": 10
+     }
+    },
+    "111": {
+     "signals": {
+      "iron-plate": 11
+     }
+    },
+    "112": {
+     "signals": {
+      "iron-plate": 12
+     }
+    },
+    "113": {
+     "signals": {
+      "iron-plate": 13
+     }
+    },
+    "114": {
+     "signals": {
+      "iron-plate": 14
+     }
+    },
+    "115": {
+     "signals": {
+      "iron-plate": 15
+     }
+    },
+    "116": {
+     "signals": {
+      "iron-plate": 16
+     }
+    },
+    "117": {
+     "signals": {
+      "iron-plate": 17
+     }
+    },
+    "118": {
+     "signals": {
+      "iron-plate": 18
+     }
+    },
+    "119": {
+     "signals": {
+      "iron-plate": 19
+     }
+    },
+    "120": {
+     "signals": {
+      "iron-plate": 20
+     }
+    }
+   },
+   "networks_truncated": true,
+   "truncated": false,
+   "uncharted": false
+  }
+ }
+}

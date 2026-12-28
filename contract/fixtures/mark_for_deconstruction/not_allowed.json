@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "allow": [], "entities": [{"name": "assembling-machine-2", "position": {"x": 1.5, "y": 1.5}}]},
+ "response": {"v": 2, "ok": false, "error": {"code": "not_allowed", "message": "player bob may not change the map"}}}

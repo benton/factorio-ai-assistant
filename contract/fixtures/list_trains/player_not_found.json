@@ -1,0 +1,13 @@
+{
+ "request": {
+  "player_index": 9
+ },
+ "response": {
+  "error": {
+   "code": "player_not_found",
+   "message": "no connected player 9"
+  },
+  "ok": false,
+  "v": 2
+ }
+}

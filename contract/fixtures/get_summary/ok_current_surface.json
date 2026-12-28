@@ -1,0 +1,11 @@
+{"request": {"player_index": 1},
+ "response": {"v": 2, "ok": true, "data": {
+   "surface": "nauvis",
+   "research": {"current": "automation", "progress": 0.5, "queue": ["automation", "logistics"]},
+   "power": [
+     {"network_id": 3, "production_kw": 30, "consumption_kw": 0},
+     {"network_id": 7, "production_kw": 120, "consumption_kw": 90}],
+   "production": [
+     {"name": "iron-plate", "produced_per_min": 60, "consumed_per_min": 20},
+     {"name": "copper-plate", "produced_per_min": 30, "consumed_per_min": 0},
+     {"name": "iron-gear-wheel", "produced_per_min": 10, "consumed_per_min": 0}]}}}

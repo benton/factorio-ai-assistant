@@ -1,0 +1,83 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "trains": [
+    {
+     "id": 1,
+     "state": "on_the_path",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "schedule": {
+      "stations": [
+       "Stop 1",
+       "Stop 2",
+       "Stop 3",
+       "Stop 4",
+       "Stop 5",
+       "Stop 6",
+       "Stop 7",
+       "Stop 8",
+       "Stop 9",
+       "Stop 10",
+       "Stop 11",
+       "Stop 12",
+       "Stop 13",
+       "Stop 14",
+       "Stop 15",
+       "Stop 16",
+       "Stop 17",
+       "Stop 18",
+       "Stop 19",
+       "Stop 20",
+       "Stop 21",
+       "Stop 22",
+       "Stop 23",
+       "Stop 24",
+       "Stop 25",
+       "Stop 26",
+       "Stop 27",
+       "Stop 28",
+       "Stop 29",
+       "Stop 30",
+       "Stop 31",
+       "Stop 32",
+       "Stop 33",
+       "Stop 34",
+       "Stop 35",
+       "Stop 36",
+       "Stop 37",
+       "Stop 38",
+       "Stop 39",
+       "Stop 40",
+       "Stop 41",
+       "Stop 42",
+       "Stop 43",
+       "Stop 44",
+       "Stop 45",
+       "Stop 46",
+       "Stop 47",
+       "Stop 48",
+       "Stop 49",
+       "Stop 50"
+      ],
+      "current": 51,
+      "truncated": true
+     }
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

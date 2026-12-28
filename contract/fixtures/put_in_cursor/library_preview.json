@@ -1,0 +1,14 @@
+{
+ "request": {
+  "player_index": 1,
+  "library_path": "1"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "record_preview",
+   "message": "<any>"
+  }
+ }
+}

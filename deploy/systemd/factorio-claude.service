@@ -1,0 +1,20 @@
+# Claude bot for the Factorio server. Independent of factorio.service: the
+# session (and its login and channel prompts) survives game restarts, and
+# factorio-mcp reconnects to RCON when the game comes back.
+[Unit]
+Description=Factorio Claude bot (Claude Code + factorio-mcp)
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Restart=always
+RestartSec=10
+ExecStartPre=-/usr/bin/docker rm -f factorio-claude
+ExecStart=/usr/bin/docker run --rm --name factorio-claude --net host \
+  --env-file /srv/factorio-claude/bot.env \
+  -v /srv/factorio-claude/home:/home/bot \
+  factorio-claude:latest
+ExecStop=/usr/bin/docker stop -t 20 factorio-claude
+
+[Install]
+WantedBy=multi-user.target

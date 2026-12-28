@@ -1,0 +1,21 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "constant-combinator",
+   "position": {
+    "x": 40,
+    "y": 2
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "entity is in a chunk the player's force has not charted"
+  }
+ }
+}

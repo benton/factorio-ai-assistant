@@ -1,0 +1,2725 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 64,
+    "y": 64
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "networks": [
+    {
+     "network_id": 1,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 1,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 2,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 2,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 3,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 3,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 4,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 4,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 5,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 5,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 6,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 6,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 7,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 7,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 8,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 8,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 9,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 9,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 10,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 0.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 0.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 10,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 0.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 11,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 11,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 12,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 12,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 13,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 13,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 14,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 14,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 15,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 15,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 16,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 16,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 17,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 17,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 18,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 18,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 19,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 19,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 20,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 2.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 2.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 20,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 2.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 21,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 21,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 22,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 22,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 23,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 23,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 24,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 24,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 25,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 25,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 26,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 26,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 27,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 27,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 28,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 28,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 29,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 29,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 30,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 4.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 4.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 30,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 4.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 31,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 31,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 32,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 32,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 33,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 33,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 34,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 34,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 35,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 35,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 36,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 36,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 37,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 37,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 38,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 38,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 39,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 39,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 40,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 6.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 6.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 40,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 6.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 41,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 41,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 42,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 42,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 43,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 43,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 44,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 44,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 45,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 45,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 46,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 46,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 47,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 47,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 48,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 48,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 49,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 49,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 50,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 8.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 8.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 50,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 8.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 51,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 51,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 52,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 52,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 53,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 53,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 54,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 54,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 55,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 55,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 56,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 56,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 57,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 57,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 58,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 58,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 59,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 59,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 60,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 10.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 10.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 60,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 10.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 61,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 61,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 62,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 62,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 63,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 63,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 64,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 64,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 65,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 65,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 66,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 66,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 67,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 67,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 68,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 68,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 69,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 69,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 70,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 12.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 12.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 70,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 12.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 71,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 71,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 72,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 72,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 73,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 73,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 74,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 74,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 75,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 75,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 76,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 76,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 77,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 77,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 78,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 78,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 79,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 79,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 80,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 14.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 14.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 80,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 14.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 81,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 81,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 82,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 82,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 83,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 83,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 84,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 84,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 85,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 85,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 86,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 86,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 87,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 87,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 88,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 88,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 89,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 89,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 90,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 16.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 16.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 90,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 16.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 91,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 0.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 0.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 91,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 0.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 92,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 2.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 2.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 92,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 2.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 93,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 4.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 4.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 93,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 4.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 94,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 6.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 6.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 94,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 6.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 95,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 8.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 8.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 95,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 8.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 96,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 10.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 10.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 96,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 10.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 97,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 12.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 12.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 97,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 12.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 98,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 14.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 14.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 98,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 14.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 99,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 16.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 16.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 99,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 16.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    },
+    {
+     "network_id": 100,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 18.5,
+       "y": 18.5
+      },
+      "right_bottom": {
+       "x": 18.5,
+       "y": 18.5
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 100,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 18.5,
+        "y": 18.5
+       }
+      }
+     ],
+     "production_kw": 0,
+     "consumption_kw": 0
+    }
+   ],
+   "truncated": true,
+   "uncharted": false
+  }
+ }
+}

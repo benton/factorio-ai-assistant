@@ -1,0 +1,14 @@
+{
+ "request": {
+  "limit": 51,
+  "player_index": 1
+ },
+ "response": {
+  "error": {
+   "code": "bad_request",
+   "message": "limit must be 1..50"
+  },
+  "ok": false,
+  "v": 2
+ }
+}

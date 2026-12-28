@@ -1,0 +1,7 @@
+{"request": {"player_index": 1, "allow": [], "entities": [
+   {"name": "assembling-machine-2", "position": {"x": 13.5, "y": 1.5}},
+   {"name": "assembling-machine-2", "position": {"x": 1.5, "y": 1.5}},
+   {"name": "assembling-machine-2", "position": {"x": 9.5, "y": 1.5}}]},
+ "response": {"v": 2, "ok": true, "data": {"cancelled": 1, "skipped": [
+   {"index": 1, "reason": "not_marked"},
+   {"index": 2, "reason": "not_found"}]}}}

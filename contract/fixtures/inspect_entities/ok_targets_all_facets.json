@@ -1,0 +1,108 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "assembling-machine-2",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 6,
+     "y": 2
+    }
+   },
+   {
+    "name": "cargo-wagon",
+    "position": {
+     "x": 10,
+     "y": 2
+    }
+   }
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "assembling-machine-2",
+     "type": "assembling-machine",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "status": "working",
+     "health": 300,
+     "recipe": {
+      "recipe": "iron-gear-wheel@rare",
+      "progress": 0.5,
+      "products_finished": 12
+     },
+     "inventories": {
+      "crafter_input": {
+       "items": {
+        "iron-plate": 4
+       }
+      }
+     },
+     "circuit": {
+      "circuit_red": 7
+     },
+     "power": {
+      "network_id": 3,
+      "connected": true
+     }
+    },
+    {
+     "unit_number": 2,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "inventories": {
+      "chest": {
+       "items": {
+        "iron-plate": 100
+       },
+       "slots": 16,
+       "free": 14,
+       "bar": 5
+      }
+     }
+    },
+    {
+     "unit_number": 3,
+     "name": "cargo-wagon",
+     "type": "cargo-wagon",
+     "position": {
+      "x": 10,
+      "y": 2
+     },
+     "train": {
+      "id": 9,
+      "state": "wait_station"
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {
+    "7": {
+     "signals": {
+      "iron-plate": 4,
+      "virtual:signal-A": 1
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "constant-combinator",
+   "position": {
+    "x": 9,
+    "y": 9
+   }
+  },
+  "wire": "red"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "no constant-combinator at 9,9"
+  }
+ }
+}

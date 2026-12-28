@@ -1,0 +1,664 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "stops": [
+    {
+     "unit_number": 1,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 1,
+      "y": 5
+     },
+     "backer_name": "Stop 001",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 2,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 2,
+      "y": 5
+     },
+     "backer_name": "Stop 002",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 3,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 3,
+      "y": 5
+     },
+     "backer_name": "Stop 003",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 4,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 4,
+      "y": 5
+     },
+     "backer_name": "Stop 004",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 5,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 5,
+      "y": 5
+     },
+     "backer_name": "Stop 005",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 6,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 6,
+      "y": 5
+     },
+     "backer_name": "Stop 006",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 7,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 7,
+      "y": 5
+     },
+     "backer_name": "Stop 007",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 8,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 8,
+      "y": 5
+     },
+     "backer_name": "Stop 008",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 9,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 9,
+      "y": 5
+     },
+     "backer_name": "Stop 009",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 10,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 10,
+      "y": 5
+     },
+     "backer_name": "Stop 010",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 11,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 11,
+      "y": 5
+     },
+     "backer_name": "Stop 011",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 12,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 12,
+      "y": 5
+     },
+     "backer_name": "Stop 012",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 13,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 13,
+      "y": 5
+     },
+     "backer_name": "Stop 013",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 14,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 14,
+      "y": 5
+     },
+     "backer_name": "Stop 014",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 15,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 15,
+      "y": 5
+     },
+     "backer_name": "Stop 015",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 16,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 16,
+      "y": 5
+     },
+     "backer_name": "Stop 016",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 17,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 17,
+      "y": 5
+     },
+     "backer_name": "Stop 017",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 18,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 18,
+      "y": 5
+     },
+     "backer_name": "Stop 018",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 19,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 19,
+      "y": 5
+     },
+     "backer_name": "Stop 019",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 20,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 20,
+      "y": 5
+     },
+     "backer_name": "Stop 020",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 21,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 21,
+      "y": 5
+     },
+     "backer_name": "Stop 021",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 22,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 22,
+      "y": 5
+     },
+     "backer_name": "Stop 022",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 23,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 23,
+      "y": 5
+     },
+     "backer_name": "Stop 023",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 24,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 24,
+      "y": 5
+     },
+     "backer_name": "Stop 024",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 25,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 25,
+      "y": 5
+     },
+     "backer_name": "Stop 025",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 26,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 26,
+      "y": 5
+     },
+     "backer_name": "Stop 026",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 27,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 27,
+      "y": 5
+     },
+     "backer_name": "Stop 027",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 28,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 28,
+      "y": 5
+     },
+     "backer_name": "Stop 028",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 29,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 29,
+      "y": 5
+     },
+     "backer_name": "Stop 029",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 30,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 30,
+      "y": 5
+     },
+     "backer_name": "Stop 030",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 31,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 31,
+      "y": 5
+     },
+     "backer_name": "Stop 031",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 32,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 32,
+      "y": 5
+     },
+     "backer_name": "Stop 032",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 33,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 33,
+      "y": 5
+     },
+     "backer_name": "Stop 033",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 34,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 34,
+      "y": 5
+     },
+     "backer_name": "Stop 034",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 35,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 35,
+      "y": 5
+     },
+     "backer_name": "Stop 035",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 36,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 36,
+      "y": 5
+     },
+     "backer_name": "Stop 036",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 37,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 37,
+      "y": 5
+     },
+     "backer_name": "Stop 037",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 38,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 38,
+      "y": 5
+     },
+     "backer_name": "Stop 038",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 39,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 39,
+      "y": 5
+     },
+     "backer_name": "Stop 039",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 40,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 40,
+      "y": 5
+     },
+     "backer_name": "Stop 040",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 41,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 41,
+      "y": 5
+     },
+     "backer_name": "Stop 041",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 42,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 42,
+      "y": 5
+     },
+     "backer_name": "Stop 042",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 43,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 43,
+      "y": 5
+     },
+     "backer_name": "Stop 043",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 44,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 44,
+      "y": 5
+     },
+     "backer_name": "Stop 044",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 45,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 45,
+      "y": 5
+     },
+     "backer_name": "Stop 045",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 46,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 46,
+      "y": 5
+     },
+     "backer_name": "Stop 046",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 47,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 47,
+      "y": 5
+     },
+     "backer_name": "Stop 047",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 48,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 48,
+      "y": 5
+     },
+     "backer_name": "Stop 048",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 49,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 49,
+      "y": 5
+     },
+     "backer_name": "Stop 049",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    },
+    {
+     "unit_number": 50,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 50,
+      "y": 5
+     },
+     "backer_name": "Stop 050",
+     "trains_count": 0,
+     "incoming": [],
+     "status": "working"
+    }
+   ],
+   "truncated": true
+  }
+ }
+}

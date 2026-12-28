@@ -1,0 +1,437 @@
+{
+ "request": {
+  "paths": [
+   "1"
+  ],
+  "detail": "summary"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "results": [
+    {
+     "path": "1/1",
+     "names": [
+      "Pack",
+      "B1"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/2",
+     "names": [
+      "Pack",
+      "B2"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/3",
+     "names": [
+      "Pack",
+      "B3"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/4",
+     "names": [
+      "Pack",
+      "B4"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/5",
+     "names": [
+      "Pack",
+      "B5"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/6",
+     "names": [
+      "Pack",
+      "B6"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/7",
+     "names": [
+      "Pack",
+      "B7"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/8",
+     "names": [
+      "Pack",
+      "B8"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/9",
+     "names": [
+      "Pack",
+      "B9"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/10",
+     "names": [
+      "Pack",
+      "B10"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/11",
+     "names": [
+      "Pack",
+      "B11"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/12",
+     "names": [
+      "Pack",
+      "B12"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/13",
+     "names": [
+      "Pack",
+      "B13"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/14",
+     "names": [
+      "Pack",
+      "B14"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/15",
+     "names": [
+      "Pack",
+      "B15"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/16",
+     "names": [
+      "Pack",
+      "B16"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/17",
+     "names": [
+      "Pack",
+      "B17"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/18",
+     "names": [
+      "Pack",
+      "B18"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/19",
+     "names": [
+      "Pack",
+      "B19"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    },
+    {
+     "path": "1/20",
+     "names": [
+      "Pack",
+      "B20"
+     ],
+     "checksum": "<any>",
+     "summary": {
+      "entity_counts": {},
+      "footprint": {
+       "left_top": {
+        "x": 0,
+        "y": 0
+       },
+       "right_bottom": {
+        "x": 0,
+        "y": 0
+       }
+      }
+     }
+    }
+   ],
+   "truncated": true
+  }
+ }
+}

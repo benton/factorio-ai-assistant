@@ -1,0 +1,50 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "arithmetic-combinator",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "circuit"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "arithmetic-combinator",
+     "type": "arithmetic-combinator",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "circuit": {
+      "combinator_input_red": 11,
+      "combinator_output_green": 12
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {
+    "11": {
+     "signals": {
+      "copper-plate": 5
+     }
+    },
+    "12": {
+     "signals": {}
+    }
+   }
+  }
+ }
+}

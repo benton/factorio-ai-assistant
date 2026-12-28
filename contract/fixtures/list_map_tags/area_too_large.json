@@ -1,0 +1,23 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 513,
+    "y": 10
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "area_too_large",
+   "message": "area 513x10 exceeds 512x512 tiles"
+  }
+ }
+}

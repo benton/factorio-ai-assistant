@@ -1,0 +1,7 @@
+{"request": {},
+ "response": {"v": 2, "ok": true, "data": {
+   "tick": 60, "players_online": 0, "rockets_launched": 0,
+   "research": {"progress": 0, "researched": 0},
+   "surfaces": [{"name": "nauvis", "platform": false, "evolution": 0,
+                 "items": [], "fluids": [], "pollution": [], "kills": {}, "built": {}}],
+   "power": []}}}

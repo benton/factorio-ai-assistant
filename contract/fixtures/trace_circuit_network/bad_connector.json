@@ -1,0 +1,22 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "constant-combinator",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red",
+  "connector": "combinator_input"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "constant-combinator has no combinator_input_red connector"
+  }
+ }
+}

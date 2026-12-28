@@ -1,0 +1,13 @@
+{
+ "request": {
+  "path": "9"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "record_not_found",
+   "message": "<any>"
+  }
+ }
+}

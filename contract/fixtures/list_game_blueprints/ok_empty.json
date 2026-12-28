@@ -1,0 +1,13 @@
+{
+ "request": {},
+ "response": {
+  "data": {
+   "root": {
+    "checksum": "00000000",
+    "path": ""
+   }
+  },
+  "ok": true,
+  "v": 2
+ }
+}

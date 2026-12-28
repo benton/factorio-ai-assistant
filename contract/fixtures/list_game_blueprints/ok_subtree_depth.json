@@ -1,0 +1,38 @@
+{
+ "request": {
+  "path": "1",
+  "depth": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "root": {
+    "path": "1",
+    "names": [
+     "Outer"
+    ],
+    "type": "book",
+    "label": "Outer",
+    "child_count": 2,
+    "children": [
+     {
+      "path": "1/1",
+      "type": "book",
+      "label": "Inner",
+      "child_count": 1,
+      "partial": true
+     },
+     {
+      "path": "1/2",
+      "type": "blueprint",
+      "label": "Top",
+      "checksum": "75235029",
+      "entities": 1
+     }
+    ],
+    "partial": true
+   }
+  }
+ }
+}

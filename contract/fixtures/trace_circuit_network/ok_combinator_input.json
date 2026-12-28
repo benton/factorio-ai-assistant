@@ -1,0 +1,45 @@
+{
+ "request": {
+  "player_index": 1,
+  "entity": {
+   "name": "arithmetic-combinator",
+   "position": {
+    "x": 2,
+    "y": 2
+   }
+  },
+  "wire": "red",
+  "connector": "combinator_input"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "network_id": 11,
+   "signals": {},
+   "members": [
+    {
+     "unit_number": 1,
+     "name": "arithmetic-combinator",
+     "type": "arithmetic-combinator",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "connector": "combinator_input_red"
+    },
+    {
+     "unit_number": 3,
+     "name": "small-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 4,
+      "y": 2
+     },
+     "connector": "circuit_red"
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

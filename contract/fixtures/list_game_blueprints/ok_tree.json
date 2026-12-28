@@ -1,0 +1,47 @@
+{
+ "request": {},
+ "response": {
+  "data": {
+   "root": {
+    "checksum": "4aee1650",
+    "child_count": 2,
+    "children": [
+     {
+      "checksum": "5c84fcd4",
+      "description": "Iron smelting column",
+      "entities": 2,
+      "label": "Smelter",
+      "path": "1",
+      "type": "blueprint"
+     },
+     {
+      "checksum": "12316a0b",
+      "child_count": 2,
+      "children": [
+       {
+        "checksum": "bbf540a6",
+        "description": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx…",
+        "entities": 1,
+        "label": "Straight",
+        "path": "2/1",
+        "type": "blueprint"
+       },
+       {
+        "checksum": "89538427",
+        "label": "Trees",
+        "path": "2/2",
+        "type": "deconstruction"
+       }
+      ],
+      "label": "Rails",
+      "path": "2",
+      "type": "book"
+     }
+    ],
+    "path": ""
+   }
+  },
+  "ok": true,
+  "v": 2
+ }
+}

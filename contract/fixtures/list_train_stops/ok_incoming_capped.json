@@ -1,0 +1,48 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "stops": [
+    {
+     "unit_number": 1,
+     "name": "train-stop",
+     "type": "train-stop",
+     "position": {
+      "x": 5,
+      "y": 5
+     },
+     "backer_name": "Hub",
+     "trains_count": 25,
+     "incoming": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "status": "working"
+    }
+   ],
+   "truncated": false
+  }
+ }
+}

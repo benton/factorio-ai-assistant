@@ -1,0 +1,18 @@
+{
+ "request": {
+  "known": {
+   "": "f91bd6c8"
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "root": {
+    "path": "",
+    "checksum": "f91bd6c8",
+    "unchanged": true
+   }
+  }
+ }
+}

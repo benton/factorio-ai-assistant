@@ -1,0 +1,1 @@
+{"request": {"player_index": 1, "library_path": "1", "cursor": true}, "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "give exactly one of library_path or cursor"}}}

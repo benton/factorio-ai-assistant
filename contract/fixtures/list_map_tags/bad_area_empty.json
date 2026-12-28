@@ -1,0 +1,23 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 5,
+    "y": 5
+   },
+   "right_bottom": {
+    "x": 5,
+    "y": 10
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "area must have positive size"
+  }
+ }
+}

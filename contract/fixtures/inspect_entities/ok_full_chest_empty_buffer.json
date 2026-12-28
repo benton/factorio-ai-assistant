@@ -1,0 +1,69 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "name": "accumulator",
+    "position": {
+     "x": 6,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "inventories",
+   "power"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "inventories": {
+      "chest": {
+       "items": {
+        "iron-plate": 3200
+       },
+       "slots": 32,
+       "free": 0
+      }
+     }
+    },
+    {
+     "unit_number": 2,
+     "name": "accumulator",
+     "type": "accumulator",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "power": {
+      "network_id": 3,
+      "connected": true,
+      "buffer_j": 5000000,
+      "energy_j": 0
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

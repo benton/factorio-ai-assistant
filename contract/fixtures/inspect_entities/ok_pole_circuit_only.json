@@ -1,0 +1,44 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "medium-electric-pole",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "circuit"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "medium-electric-pole",
+     "type": "electric-pole",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 31
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {
+    "31": {
+     "signals": {}
+    }
+   }
+  }
+ }
+}

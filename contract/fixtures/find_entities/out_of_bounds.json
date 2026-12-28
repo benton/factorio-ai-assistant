@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "area": {"left_top": {"x": 9007199254740000, "y": 0}, "right_bottom": {"x": 9007199254740500, "y": 10}}},
+ "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "area.left_top must be within 2000000 tiles of the map centre"}}}

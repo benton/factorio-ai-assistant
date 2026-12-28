@@ -1,0 +1,10 @@
+{
+  "name": "factorio-ai-assistant",
+  "version": "0.5.0",
+  "title": "Factorio AI Assistant",
+  "author": "benton",
+  "homepage": "https://github.com/benton/factorio-ai-assistant",
+  "description": "An AI building assistant you talk to in game chat. It reads your factory, answers questions, and designs blueprints it can hand you or place as ghosts. Needs a free companion program and Claude Code running outside the game: see the homepage for setup.",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0"]
+}

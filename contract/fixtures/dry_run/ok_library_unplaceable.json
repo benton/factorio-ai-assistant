@@ -1,0 +1,40 @@
+{
+ "request": {
+  "player_index": 1,
+  "origin": {
+   "x": 100,
+   "y": -40
+  },
+  "library_path": "3"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "total": 4,
+   "placeable_count": 1,
+   "unplaceable": [
+    {
+     "name": "laser-turret",
+     "reason": "unknown_entity",
+     "count": 2
+    },
+    {
+     "name": "transport-belt",
+     "reason": "collision",
+     "count": 1
+    }
+   ],
+   "missing_items": {
+    "transport-belt": 1
+   },
+   "source": {
+    "path": "3",
+    "names": [
+     "Mixed"
+    ],
+    "checksum": "<any>"
+   }
+  }
+ }
+}

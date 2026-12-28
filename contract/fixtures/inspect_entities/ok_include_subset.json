@@ -1,0 +1,38 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "assembling-machine-2",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "status"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "assembling-machine-2",
+     "type": "assembling-machine",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "status": "working"
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

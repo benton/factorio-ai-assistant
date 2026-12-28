@@ -1,0 +1,274 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "trains": [
+    {
+     "id": 1,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 2,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 3,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 4,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 5,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 6,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 7,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 8,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 9,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 10,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 11,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 12,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 13,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 14,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 15,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 16,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 17,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 18,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 19,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    },
+    {
+     "id": 20,
+     "state": "no_schedule",
+     "manual_mode": false,
+     "speed": 0,
+     "locomotives": 1,
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "position": {
+      "x": 10,
+      "y": 20
+     }
+    }
+   ],
+   "truncated": true
+  }
+ }
+}

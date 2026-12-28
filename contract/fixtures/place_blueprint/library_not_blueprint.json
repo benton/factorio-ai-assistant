@@ -1,0 +1,19 @@
+{
+ "request": {
+  "player_index": 1,
+  "allow": [],
+  "origin": {
+   "x": 0,
+   "y": 0
+  },
+  "library_path": "1"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "bad_request",
+   "message": "only blueprints can be used, not book"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{"request": {},
+ "response": {"v": 2, "ok": true, "data": {
+   "tick": 3600, "players_online": 2, "rockets_launched": 1,
+   "research": {"current": "automation", "progress": 0.5, "researched": 3},
+   "surfaces": [
+     {"name": "nauvis", "platform": false, "evolution": 0.25,
+      "items": [
+        {"name": "copper-plate", "quality": "normal", "produced": 30, "consumed": 0},
+        {"name": "iron-plate", "quality": "normal", "produced": 60, "consumed": 20},
+        {"name": "iron-plate", "quality": "rare", "produced": 2, "consumed": 0}],
+      "fluids": [{"name": "water", "produced": 1200, "consumed": 1000}],
+      "pollution": [{"source": "boiler", "emitted": 30, "absorbed": 0}, {"source": "tree", "emitted": 0, "absorbed": 12}],
+      "kills": {"small-biter": 4}, "built": {"stone-furnace": 10}},
+     {"name": "platform-1", "platform": true, "platform_name": "Ship \"A\"",
+      "items": [{"name": "iron-plate", "quality": "normal", "produced": 5, "consumed": 0}],
+      "fluids": [], "pollution": [], "kills": {}, "built": {}}],
+   "power": [{"surface": "nauvis", "network_id": 7,
+              "production_w": {"steam-engine": 120000}, "consumption_w": {"assembling-machine-1": 90000},
+              "accumulator_charge": 0.5}]}}}

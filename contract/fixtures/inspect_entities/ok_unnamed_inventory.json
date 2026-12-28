@@ -1,0 +1,44 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "wooden-chest",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "inventories"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "wooden-chest",
+     "type": "container",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "inventories": {
+      "1": {
+       "items": {
+        "wood": 3
+       }
+      }
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

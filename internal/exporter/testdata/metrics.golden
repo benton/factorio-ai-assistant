@@ -1,0 +1,63 @@
+# HELP factorio_accumulator_charge_ratio Stored energy over capacity of a network's accumulators, 0 to 1.
+# TYPE factorio_accumulator_charge_ratio gauge
+factorio_accumulator_charge_ratio{surface="nauvis",network="7"} 0.5
+# HELP factorio_entities_built_total Entities built by the player force (game total).
+# TYPE factorio_entities_built_total counter
+factorio_entities_built_total{surface="nauvis",entity="stone-furnace"} 10
+# HELP factorio_evolution_factor Enemy evolution factor.
+# TYPE factorio_evolution_factor gauge
+factorio_evolution_factor{surface="nauvis"} 0.25
+# HELP factorio_fluid_consumed_total Fluid consumed (game total).
+# TYPE factorio_fluid_consumed_total counter
+factorio_fluid_consumed_total{surface="nauvis",fluid="water"} 1000
+# HELP factorio_fluid_produced_total Fluid produced (game total).
+# TYPE factorio_fluid_produced_total counter
+factorio_fluid_produced_total{surface="nauvis",fluid="water"} 1200
+# HELP factorio_game_tick Game tick of the snapshot.
+# TYPE factorio_game_tick gauge
+factorio_game_tick 3600
+# HELP factorio_item_consumed_total Items consumed (game total).
+# TYPE factorio_item_consumed_total counter
+factorio_item_consumed_total{surface="nauvis",item="iron-plate",quality="normal"} 20
+# HELP factorio_item_produced_total Items produced (game total).
+# TYPE factorio_item_produced_total counter
+factorio_item_produced_total{surface="nauvis",item="copper-plate",quality="normal"} 30
+factorio_item_produced_total{surface="nauvis",item="iron-plate",quality="normal"} 60
+factorio_item_produced_total{surface="nauvis",item="iron-plate",quality="rare"} 2
+factorio_item_produced_total{surface="platforms",item="iron-plate",quality="normal"} 5
+# HELP factorio_kills_total Entities killed by the player force (game total).
+# TYPE factorio_kills_total counter
+factorio_kills_total{surface="nauvis",entity="small-biter"} 4
+# HELP factorio_players_online Connected players.
+# TYPE factorio_players_online gauge
+factorio_players_online 2
+# HELP factorio_poll_duration_seconds Duration of the last poll.
+# TYPE factorio_poll_duration_seconds gauge
+factorio_poll_duration_seconds 0.05
+# HELP factorio_poll_errors_total Failed polls since the exporter started.
+# TYPE factorio_poll_errors_total counter
+factorio_poll_errors_total 0
+# HELP factorio_pollution_absorbed_total Pollution absorbed by source (game total).
+# TYPE factorio_pollution_absorbed_total counter
+factorio_pollution_absorbed_total{surface="nauvis",source="tree"} 12
+# HELP factorio_pollution_emitted_total Pollution emitted by source (game total).
+# TYPE factorio_pollution_emitted_total counter
+factorio_pollution_emitted_total{surface="nauvis",source="boiler"} 30
+# HELP factorio_power_consumption_watts Electric consumption by entity, one-minute average.
+# TYPE factorio_power_consumption_watts gauge
+factorio_power_consumption_watts{surface="nauvis",network="7",entity="assembling-machine-1"} 90000
+# HELP factorio_power_production_watts Electric production by entity, one-minute average.
+# TYPE factorio_power_production_watts gauge
+factorio_power_production_watts{surface="nauvis",network="7",entity="steam-engine"} 120000
+# HELP factorio_research_progress Progress of the current research, 0 to 1.
+# TYPE factorio_research_progress gauge
+factorio_research_progress{tech="automation"} 0.5
+# HELP factorio_rockets_launched_total Rockets launched.
+# TYPE factorio_rockets_launched_total counter
+factorio_rockets_launched_total 1
+# HELP factorio_technologies_researched Technologies researched.
+# TYPE factorio_technologies_researched gauge
+factorio_technologies_researched 3
+# HELP factorio_up 1 if the last poll of the game succeeded.
+# TYPE factorio_up gauge
+factorio_up 1

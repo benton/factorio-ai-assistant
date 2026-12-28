@@ -1,0 +1,13 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "data": {
+   "trains": [],
+   "truncated": false
+  },
+  "ok": true,
+  "v": 2
+ }
+}

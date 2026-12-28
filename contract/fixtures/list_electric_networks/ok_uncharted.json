@@ -1,0 +1,52 @@
+{
+ "request": {
+  "player_index": 1,
+  "area": {
+   "left_top": {
+    "x": 0,
+    "y": 0
+   },
+   "right_bottom": {
+    "x": 64,
+    "y": 32
+   }
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "networks": [
+    {
+     "network_id": 1,
+     "poles": 1,
+     "bounds": {
+      "left_top": {
+       "x": 1,
+       "y": 1
+      },
+      "right_bottom": {
+       "x": 1,
+       "y": 1
+      }
+     },
+     "examples": [
+      {
+       "unit_number": 1,
+       "name": "small-electric-pole",
+       "type": "electric-pole",
+       "position": {
+        "x": 1,
+        "y": 1
+       }
+      }
+     ],
+     "production_kw": 6,
+     "consumption_kw": 0
+    }
+   ],
+   "truncated": false,
+   "uncharted": true
+  }
+ }
+}

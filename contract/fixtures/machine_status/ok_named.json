@@ -1,0 +1,5 @@
+{"request": {"player_index": 1, "area": {"left_top": {"x": 0, "y": 0}, "right_bottom": {"x": 32, "y": 32}}, "name": "electric-mining-drill"},
+ "response": {"v": 2, "ok": true, "data": {
+   "counts": {"electric-mining-drill": {"no_power": 1}},
+   "examples": {"electric-mining-drill": {"no_power": [{"x": 14, "y": 2}]}},
+   "scanned": 1, "truncated": false, "uncharted": false}}}

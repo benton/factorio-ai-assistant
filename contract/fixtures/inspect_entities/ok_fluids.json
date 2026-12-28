@@ -1,0 +1,40 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "storage-tank",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "fluids"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "storage-tank",
+     "type": "storage-tank",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "fluids": {
+      "water": 1200.5
+     }
+    }
+   ],
+   "truncated": false,
+   "uncharted": false,
+   "networks": {}
+  }
+ }
+}

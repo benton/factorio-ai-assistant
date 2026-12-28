@@ -1,0 +1,1266 @@
+{
+ "game_version": "2.0.77",
+ "qualities": [
+  "normal",
+  "uncommon",
+  "rare",
+  "epic",
+  "legendary"
+ ],
+ "items": {
+  "accumulator": true,
+  "active-provider-chest": true,
+  "advanced-circuit": true,
+  "agricultural-science-pack": true,
+  "agricultural-tower": true,
+  "arithmetic-combinator": true,
+  "artificial-jellynut-soil": true,
+  "artificial-yumako-soil": true,
+  "artillery-shell": true,
+  "artillery-targeting-remote": true,
+  "artillery-turret": true,
+  "artillery-wagon": true,
+  "artillery-wagon-cannon": true,
+  "assembling-machine-1": true,
+  "assembling-machine-2": true,
+  "assembling-machine-3": true,
+  "asteroid-collector": true,
+  "atomic-bomb": true,
+  "automation-science-pack": true,
+  "barrel": true,
+  "battery": true,
+  "battery-equipment": true,
+  "battery-mk2-equipment": true,
+  "battery-mk3-equipment": true,
+  "beacon": true,
+  "belt-immunity-equipment": true,
+  "big-electric-pole": true,
+  "big-mining-drill": true,
+  "biochamber": true,
+  "bioflux": true,
+  "biolab": true,
+  "biter-egg": true,
+  "blueprint": true,
+  "blueprint-book": true,
+  "boiler": true,
+  "bottomless-chest": true,
+  "buffer-chest": true,
+  "bulk-inserter": true,
+  "burner-generator": true,
+  "burner-inserter": true,
+  "burner-mining-drill": true,
+  "calcite": true,
+  "cannon-shell": true,
+  "captive-biter-spawner": true,
+  "capture-robot-rocket": true,
+  "car": true,
+  "carbon": true,
+  "carbon-fiber": true,
+  "carbonic-asteroid-chunk": true,
+  "cargo-bay": true,
+  "cargo-landing-pad": true,
+  "cargo-wagon": true,
+  "centrifuge": true,
+  "chemical-plant": true,
+  "chemical-science-pack": true,
+  "cliff-explosives": true,
+  "cluster-grenade": true,
+  "coal": true,
+  "coin": true,
+  "combat-shotgun": true,
+  "concrete": true,
+  "constant-combinator": true,
+  "construction-robot": true,
+  "copper-bacteria": true,
+  "copper-cable": true,
+  "copper-ore": true,
+  "copper-plate": true,
+  "copper-wire": true,
+  "copy-paste-tool": true,
+  "crude-oil-barrel": true,
+  "crusher": true,
+  "cryogenic-plant": true,
+  "cryogenic-science-pack": true,
+  "cut-paste-tool": true,
+  "decider-combinator": true,
+  "deconstruction-planner": true,
+  "defender-capsule": true,
+  "depleted-uranium-fuel-cell": true,
+  "destroyer-capsule": true,
+  "discharge-defense-equipment": true,
+  "discharge-defense-remote": true,
+  "display-panel": true,
+  "distractor-capsule": true,
+  "efficiency-module": true,
+  "efficiency-module-2": true,
+  "efficiency-module-3": true,
+  "electric-energy-interface": true,
+  "electric-engine-unit": true,
+  "electric-furnace": true,
+  "electric-mining-drill": true,
+  "electromagnetic-plant": true,
+  "electromagnetic-science-pack": true,
+  "electronic-circuit": true,
+  "empty-module-slot": true,
+  "energy-shield-equipment": true,
+  "energy-shield-mk2-equipment": true,
+  "engine-unit": true,
+  "exoskeleton-equipment": true,
+  "explosive-cannon-shell": true,
+  "explosive-rocket": true,
+  "explosive-uranium-cannon-shell": true,
+  "explosives": true,
+  "express-loader": true,
+  "express-splitter": true,
+  "express-transport-belt": true,
+  "express-underground-belt": true,
+  "fast-inserter": true,
+  "fast-loader": true,
+  "fast-splitter": true,
+  "fast-transport-belt": true,
+  "fast-underground-belt": true,
+  "firearm-magazine": true,
+  "fission-reactor-equipment": true,
+  "flamethrower": true,
+  "flamethrower-ammo": true,
+  "flamethrower-turret": true,
+  "fluid-wagon": true,
+  "fluoroketone-cold-barrel": true,
+  "fluoroketone-hot-barrel": true,
+  "flying-robot-frame": true,
+  "foundation": true,
+  "foundry": true,
+  "fusion-generator": true,
+  "fusion-power-cell": true,
+  "fusion-reactor": true,
+  "fusion-reactor-equipment": true,
+  "gate": true,
+  "green-wire": true,
+  "grenade": true,
+  "gun-turret": true,
+  "hazard-concrete": true,
+  "heat-exchanger": true,
+  "heat-interface": true,
+  "heat-pipe": true,
+  "heating-tower": true,
+  "heavy-armor": true,
+  "heavy-oil-barrel": true,
+  "holmium-ore": true,
+  "holmium-plate": true,
+  "ice": true,
+  "ice-platform": true,
+  "infinity-cargo-wagon": true,
+  "infinity-chest": true,
+  "infinity-pipe": true,
+  "inserter": true,
+  "iron-bacteria": true,
+  "iron-chest": true,
+  "iron-gear-wheel": true,
+  "iron-ore": true,
+  "iron-plate": true,
+  "iron-stick": true,
+  "item-unknown": true,
+  "jelly": true,
+  "jellynut": true,
+  "jellynut-seed": true,
+  "lab": true,
+  "land-mine": true,
+  "landfill": true,
+  "lane-splitter": true,
+  "laser-turret": true,
+  "light-armor": true,
+  "light-oil-barrel": true,
+  "lightning-collector": true,
+  "lightning-rod": true,
+  "linked-belt": true,
+  "linked-chest": true,
+  "lithium": true,
+  "lithium-plate": true,
+  "loader": true,
+  "locomotive": true,
+  "logistic-robot": true,
+  "logistic-science-pack": true,
+  "long-handed-inserter": true,
+  "low-density-structure": true,
+  "lubricant-barrel": true,
+  "mech-armor": true,
+  "medium-electric-pole": true,
+  "metallic-asteroid-chunk": true,
+  "metallurgic-science-pack": true,
+  "military-science-pack": true,
+  "modular-armor": true,
+  "night-vision-equipment": true,
+  "no-item": true,
+  "nuclear-fuel": true,
+  "nuclear-reactor": true,
+  "nutrients": true,
+  "offshore-pump": true,
+  "oil-refinery": true,
+  "one-way-valve": true,
+  "overflow-valve": true,
+  "overgrowth-jellynut-soil": true,
+  "overgrowth-yumako-soil": true,
+  "oxide-asteroid-chunk": true,
+  "parameter-0": true,
+  "parameter-1": true,
+  "parameter-2": true,
+  "parameter-3": true,
+  "parameter-4": true,
+  "parameter-5": true,
+  "parameter-6": true,
+  "parameter-7": true,
+  "parameter-8": true,
+  "parameter-9": true,
+  "passive-provider-chest": true,
+  "pentapod-egg": true,
+  "personal-laser-defense-equipment": true,
+  "personal-roboport-equipment": true,
+  "personal-roboport-mk2-equipment": true,
+  "petroleum-gas-barrel": true,
+  "piercing-rounds-magazine": true,
+  "piercing-shotgun-shell": true,
+  "pipe": true,
+  "pipe-to-ground": true,
+  "pistol": true,
+  "plastic-bar": true,
+  "poison-capsule": true,
+  "power-armor": true,
+  "power-armor-mk2": true,
+  "power-switch": true,
+  "processing-unit": true,
+  "production-science-pack": true,
+  "productivity-module": true,
+  "productivity-module-2": true,
+  "productivity-module-3": true,
+  "programmable-speaker": true,
+  "promethium-asteroid-chunk": true,
+  "promethium-science-pack": true,
+  "proxy-container": true,
+  "pump": true,
+  "pumpjack": true,
+  "quality-module": true,
+  "quality-module-2": true,
+  "quality-module-3": true,
+  "quantum-processor": true,
+  "radar": true,
+  "rail": true,
+  "rail-chain-signal": true,
+  "rail-ramp": true,
+  "rail-signal": true,
+  "rail-support": true,
+  "railgun": true,
+  "railgun-ammo": true,
+  "railgun-turret": true,
+  "raw-fish": true,
+  "recycler": true,
+  "red-wire": true,
+  "refined-concrete": true,
+  "refined-hazard-concrete": true,
+  "repair-pack": true,
+  "requester-chest": true,
+  "roboport": true,
+  "rocket": true,
+  "rocket-fuel": true,
+  "rocket-launcher": true,
+  "rocket-part": true,
+  "rocket-silo": true,
+  "rocket-turret": true,
+  "science": true,
+  "scrap": true,
+  "selection-tool": true,
+  "selector-combinator": true,
+  "shotgun": true,
+  "shotgun-shell": true,
+  "simple-entity-with-force": true,
+  "simple-entity-with-owner": true,
+  "slowdown-capsule": true,
+  "small-electric-pole": true,
+  "small-lamp": true,
+  "solar-panel": true,
+  "solar-panel-equipment": true,
+  "solid-fuel": true,
+  "space-platform-foundation": true,
+  "space-platform-hub": true,
+  "space-platform-starter-pack": true,
+  "space-science-pack": true,
+  "speed-module": true,
+  "speed-module-2": true,
+  "speed-module-3": true,
+  "spidertron": true,
+  "spidertron-remote": true,
+  "spidertron-rocket-launcher-1": true,
+  "spidertron-rocket-launcher-2": true,
+  "spidertron-rocket-launcher-3": true,
+  "spidertron-rocket-launcher-4": true,
+  "splitter": true,
+  "spoilage": true,
+  "stack-inserter": true,
+  "steam-engine": true,
+  "steam-turbine": true,
+  "steel-chest": true,
+  "steel-furnace": true,
+  "steel-plate": true,
+  "stone": true,
+  "stone-brick": true,
+  "stone-furnace": true,
+  "stone-wall": true,
+  "storage-chest": true,
+  "storage-tank": true,
+  "submachine-gun": true,
+  "substation": true,
+  "sulfur": true,
+  "sulfuric-acid-barrel": true,
+  "supercapacitor": true,
+  "superconductor": true,
+  "tank": true,
+  "tank-cannon": true,
+  "tank-flamethrower": true,
+  "tank-machine-gun": true,
+  "tesla-ammo": true,
+  "tesla-turret": true,
+  "teslagun": true,
+  "thruster": true,
+  "toolbelt-equipment": true,
+  "top-up-valve": true,
+  "train-stop": true,
+  "transport-belt": true,
+  "tree-seed": true,
+  "tungsten-carbide": true,
+  "tungsten-ore": true,
+  "tungsten-plate": true,
+  "turbo-loader": true,
+  "turbo-splitter": true,
+  "turbo-transport-belt": true,
+  "turbo-underground-belt": true,
+  "underground-belt": true,
+  "upgrade-planner": true,
+  "uranium-235": true,
+  "uranium-238": true,
+  "uranium-cannon-shell": true,
+  "uranium-fuel-cell": true,
+  "uranium-ore": true,
+  "uranium-rounds-magazine": true,
+  "utility-science-pack": true,
+  "vehicle-machine-gun": true,
+  "water-barrel": true,
+  "wood": true,
+  "wooden-chest": true,
+  "yumako": true,
+  "yumako-mash": true,
+  "yumako-seed": true
+ },
+ "entities": {
+  "accumulator": [
+   {
+    "name": "accumulator",
+    "count": 1
+   }
+  ],
+  "active-provider-chest": [
+   {
+    "name": "active-provider-chest",
+    "count": 1
+   }
+  ],
+  "agricultural-tower": [
+   {
+    "name": "agricultural-tower",
+    "count": 1
+   }
+  ],
+  "arithmetic-combinator": [
+   {
+    "name": "arithmetic-combinator",
+    "count": 1
+   }
+  ],
+  "artillery-turret": [
+   {
+    "name": "artillery-turret",
+    "count": 1
+   }
+  ],
+  "artillery-wagon": [
+   {
+    "name": "artillery-wagon",
+    "count": 1
+   }
+  ],
+  "assembling-machine-1": [
+   {
+    "name": "assembling-machine-1",
+    "count": 1
+   }
+  ],
+  "assembling-machine-2": [
+   {
+    "name": "assembling-machine-2",
+    "count": 1
+   }
+  ],
+  "assembling-machine-3": [
+   {
+    "name": "assembling-machine-3",
+    "count": 1
+   }
+  ],
+  "asteroid-collector": [
+   {
+    "name": "asteroid-collector",
+    "count": 1
+   }
+  ],
+  "beacon": [
+   {
+    "name": "beacon",
+    "count": 1
+   }
+  ],
+  "big-electric-pole": [
+   {
+    "name": "big-electric-pole",
+    "count": 1
+   }
+  ],
+  "big-mining-drill": [
+   {
+    "name": "big-mining-drill",
+    "count": 1
+   }
+  ],
+  "biochamber": [
+   {
+    "name": "biochamber",
+    "count": 1
+   }
+  ],
+  "biolab": [
+   {
+    "name": "biolab",
+    "count": 1
+   }
+  ],
+  "boiler": [
+   {
+    "name": "boiler",
+    "count": 1
+   }
+  ],
+  "bottomless-chest": [
+   {
+    "name": "bottomless-chest",
+    "count": 1
+   }
+  ],
+  "buffer-chest": [
+   {
+    "name": "buffer-chest",
+    "count": 1
+   }
+  ],
+  "bulk-inserter": [
+   {
+    "name": "bulk-inserter",
+    "count": 1
+   }
+  ],
+  "burner-generator": [
+   {
+    "name": "burner-generator",
+    "count": 1
+   }
+  ],
+  "burner-inserter": [
+   {
+    "name": "burner-inserter",
+    "count": 1
+   }
+  ],
+  "burner-mining-drill": [
+   {
+    "name": "burner-mining-drill",
+    "count": 1
+   }
+  ],
+  "captive-biter-spawner": [
+   {
+    "name": "captive-biter-spawner",
+    "count": 1
+   }
+  ],
+  "car": [
+   {
+    "name": "car",
+    "count": 1
+   }
+  ],
+  "cargo-bay": [
+   {
+    "name": "cargo-bay",
+    "count": 1
+   }
+  ],
+  "cargo-landing-pad": [
+   {
+    "name": "cargo-landing-pad",
+    "count": 1
+   }
+  ],
+  "cargo-wagon": [
+   {
+    "name": "cargo-wagon",
+    "count": 1
+   }
+  ],
+  "centrifuge": [
+   {
+    "name": "centrifuge",
+    "count": 1
+   }
+  ],
+  "chemical-plant": [
+   {
+    "name": "chemical-plant",
+    "count": 1
+   }
+  ],
+  "constant-combinator": [
+   {
+    "name": "constant-combinator",
+    "count": 1
+   }
+  ],
+  "construction-robot": [
+   {
+    "name": "construction-robot",
+    "count": 1
+   }
+  ],
+  "crusher": [
+   {
+    "name": "crusher",
+    "count": 1
+   }
+  ],
+  "cryogenic-plant": [
+   {
+    "name": "cryogenic-plant",
+    "count": 1
+   }
+  ],
+  "curved-rail-a": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "curved-rail-b": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "decider-combinator": [
+   {
+    "name": "decider-combinator",
+    "count": 1
+   }
+  ],
+  "display-panel": [
+   {
+    "name": "display-panel",
+    "count": 1
+   }
+  ],
+  "electric-energy-interface": [
+   {
+    "name": "electric-energy-interface",
+    "count": 1
+   }
+  ],
+  "electric-furnace": [
+   {
+    "name": "electric-furnace",
+    "count": 1
+   }
+  ],
+  "electric-mining-drill": [
+   {
+    "name": "electric-mining-drill",
+    "count": 1
+   }
+  ],
+  "electromagnetic-plant": [
+   {
+    "name": "electromagnetic-plant",
+    "count": 1
+   }
+  ],
+  "elevated-curved-rail-a": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "elevated-curved-rail-b": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "elevated-half-diagonal-rail": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "elevated-straight-rail": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "express-loader": [
+   {
+    "name": "express-loader",
+    "count": 1
+   }
+  ],
+  "express-splitter": [
+   {
+    "name": "express-splitter",
+    "count": 1
+   }
+  ],
+  "express-transport-belt": [
+   {
+    "name": "express-transport-belt",
+    "count": 1
+   }
+  ],
+  "express-underground-belt": [
+   {
+    "name": "express-underground-belt",
+    "count": 1
+   }
+  ],
+  "fast-inserter": [
+   {
+    "name": "fast-inserter",
+    "count": 1
+   }
+  ],
+  "fast-loader": [
+   {
+    "name": "fast-loader",
+    "count": 1
+   }
+  ],
+  "fast-splitter": [
+   {
+    "name": "fast-splitter",
+    "count": 1
+   }
+  ],
+  "fast-transport-belt": [
+   {
+    "name": "fast-transport-belt",
+    "count": 1
+   }
+  ],
+  "fast-underground-belt": [
+   {
+    "name": "fast-underground-belt",
+    "count": 1
+   }
+  ],
+  "flamethrower-turret": [
+   {
+    "name": "flamethrower-turret",
+    "count": 1
+   }
+  ],
+  "fluid-wagon": [
+   {
+    "name": "fluid-wagon",
+    "count": 1
+   }
+  ],
+  "foundry": [
+   {
+    "name": "foundry",
+    "count": 1
+   }
+  ],
+  "fusion-generator": [
+   {
+    "name": "fusion-generator",
+    "count": 1
+   }
+  ],
+  "fusion-reactor": [
+   {
+    "name": "fusion-reactor",
+    "count": 1
+   }
+  ],
+  "gate": [
+   {
+    "name": "gate",
+    "count": 1
+   }
+  ],
+  "gun-turret": [
+   {
+    "name": "gun-turret",
+    "count": 1
+   }
+  ],
+  "half-diagonal-rail": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "heat-exchanger": [
+   {
+    "name": "heat-exchanger",
+    "count": 1
+   }
+  ],
+  "heat-interface": [
+   {
+    "name": "heat-interface",
+    "count": 1
+   }
+  ],
+  "heat-pipe": [
+   {
+    "name": "heat-pipe",
+    "count": 1
+   }
+  ],
+  "heating-tower": [
+   {
+    "name": "heating-tower",
+    "count": 1
+   }
+  ],
+  "infinity-cargo-wagon": [
+   {
+    "name": "infinity-cargo-wagon",
+    "count": 1
+   }
+  ],
+  "infinity-chest": [
+   {
+    "name": "infinity-chest",
+    "count": 1
+   }
+  ],
+  "infinity-pipe": [
+   {
+    "name": "infinity-pipe",
+    "count": 1
+   }
+  ],
+  "inserter": [
+   {
+    "name": "inserter",
+    "count": 1
+   }
+  ],
+  "iron-chest": [
+   {
+    "name": "iron-chest",
+    "count": 1
+   }
+  ],
+  "jellystem": [
+   {
+    "name": "jellynut-seed",
+    "count": 1
+   }
+  ],
+  "lab": [
+   {
+    "name": "lab",
+    "count": 1
+   }
+  ],
+  "land-mine": [
+   {
+    "name": "land-mine",
+    "count": 1
+   }
+  ],
+  "lane-splitter": [
+   {
+    "name": "lane-splitter",
+    "count": 1
+   }
+  ],
+  "laser-turret": [
+   {
+    "name": "laser-turret",
+    "count": 1
+   }
+  ],
+  "lightning-collector": [
+   {
+    "name": "lightning-collector",
+    "count": 1
+   }
+  ],
+  "lightning-rod": [
+   {
+    "name": "lightning-rod",
+    "count": 1
+   }
+  ],
+  "linked-belt": [
+   {
+    "name": "linked-belt",
+    "count": 1
+   }
+  ],
+  "linked-chest": [
+   {
+    "name": "linked-chest",
+    "count": 1
+   }
+  ],
+  "loader": [
+   {
+    "name": "loader",
+    "count": 1
+   }
+  ],
+  "locomotive": [
+   {
+    "name": "locomotive",
+    "count": 1
+   }
+  ],
+  "logistic-robot": [
+   {
+    "name": "logistic-robot",
+    "count": 1
+   }
+  ],
+  "long-handed-inserter": [
+   {
+    "name": "long-handed-inserter",
+    "count": 1
+   }
+  ],
+  "medium-electric-pole": [
+   {
+    "name": "medium-electric-pole",
+    "count": 1
+   }
+  ],
+  "nuclear-reactor": [
+   {
+    "name": "nuclear-reactor",
+    "count": 1
+   }
+  ],
+  "offshore-pump": [
+   {
+    "name": "offshore-pump",
+    "count": 1
+   }
+  ],
+  "oil-refinery": [
+   {
+    "name": "oil-refinery",
+    "count": 1
+   }
+  ],
+  "one-way-valve": [
+   {
+    "name": "one-way-valve",
+    "count": 1
+   }
+  ],
+  "overflow-valve": [
+   {
+    "name": "overflow-valve",
+    "count": 1
+   }
+  ],
+  "passive-provider-chest": [
+   {
+    "name": "passive-provider-chest",
+    "count": 1
+   }
+  ],
+  "pipe": [
+   {
+    "name": "pipe",
+    "count": 1
+   }
+  ],
+  "pipe-to-ground": [
+   {
+    "name": "pipe-to-ground",
+    "count": 1
+   }
+  ],
+  "power-switch": [
+   {
+    "name": "power-switch",
+    "count": 1
+   }
+  ],
+  "programmable-speaker": [
+   {
+    "name": "programmable-speaker",
+    "count": 1
+   }
+  ],
+  "proxy-container": [
+   {
+    "name": "proxy-container",
+    "count": 1
+   }
+  ],
+  "pump": [
+   {
+    "name": "pump",
+    "count": 1
+   }
+  ],
+  "pumpjack": [
+   {
+    "name": "pumpjack",
+    "count": 1
+   }
+  ],
+  "radar": [
+   {
+    "name": "radar",
+    "count": 1
+   }
+  ],
+  "rail-chain-signal": [
+   {
+    "name": "rail-chain-signal",
+    "count": 1
+   }
+  ],
+  "rail-ramp": [
+   {
+    "name": "rail-ramp",
+    "count": 1
+   }
+  ],
+  "rail-signal": [
+   {
+    "name": "rail-signal",
+    "count": 1
+   }
+  ],
+  "rail-support": [
+   {
+    "name": "rail-support",
+    "count": 1
+   }
+  ],
+  "railgun-turret": [
+   {
+    "name": "railgun-turret",
+    "count": 1
+   }
+  ],
+  "recycler": [
+   {
+    "name": "recycler",
+    "count": 1
+   }
+  ],
+  "requester-chest": [
+   {
+    "name": "requester-chest",
+    "count": 1
+   }
+  ],
+  "roboport": [
+   {
+    "name": "roboport",
+    "count": 1
+   }
+  ],
+  "rocket-silo": [
+   {
+    "name": "rocket-silo",
+    "count": 1
+   }
+  ],
+  "rocket-turret": [
+   {
+    "name": "rocket-turret",
+    "count": 1
+   }
+  ],
+  "selector-combinator": [
+   {
+    "name": "selector-combinator",
+    "count": 1
+   }
+  ],
+  "simple-entity-with-force": [
+   {
+    "name": "simple-entity-with-force",
+    "count": 1
+   }
+  ],
+  "simple-entity-with-owner": [
+   {
+    "name": "simple-entity-with-owner",
+    "count": 1
+   }
+  ],
+  "small-electric-pole": [
+   {
+    "name": "small-electric-pole",
+    "count": 1
+   }
+  ],
+  "small-lamp": [
+   {
+    "name": "small-lamp",
+    "count": 1
+   }
+  ],
+  "solar-panel": [
+   {
+    "name": "solar-panel",
+    "count": 1
+   }
+  ],
+  "space-platform-hub": [
+   {
+    "name": "space-platform-hub",
+    "count": 1
+   }
+  ],
+  "spidertron": [
+   {
+    "name": "spidertron",
+    "count": 1
+   }
+  ],
+  "splitter": [
+   {
+    "name": "splitter",
+    "count": 1
+   }
+  ],
+  "stack-inserter": [
+   {
+    "name": "stack-inserter",
+    "count": 1
+   }
+  ],
+  "steam-engine": [
+   {
+    "name": "steam-engine",
+    "count": 1
+   }
+  ],
+  "steam-turbine": [
+   {
+    "name": "steam-turbine",
+    "count": 1
+   }
+  ],
+  "steel-chest": [
+   {
+    "name": "steel-chest",
+    "count": 1
+   }
+  ],
+  "steel-furnace": [
+   {
+    "name": "steel-furnace",
+    "count": 1
+   }
+  ],
+  "stone-furnace": [
+   {
+    "name": "stone-furnace",
+    "count": 1
+   }
+  ],
+  "stone-wall": [
+   {
+    "name": "stone-wall",
+    "count": 1
+   }
+  ],
+  "storage-chest": [
+   {
+    "name": "storage-chest",
+    "count": 1
+   }
+  ],
+  "storage-tank": [
+   {
+    "name": "storage-tank",
+    "count": 1
+   }
+  ],
+  "straight-rail": [
+   {
+    "name": "rail",
+    "count": 1
+   }
+  ],
+  "substation": [
+   {
+    "name": "substation",
+    "count": 1
+   }
+  ],
+  "tank": [
+   {
+    "name": "tank",
+    "count": 1
+   }
+  ],
+  "tesla-turret": [
+   {
+    "name": "tesla-turret",
+    "count": 1
+   }
+  ],
+  "thruster": [
+   {
+    "name": "thruster",
+    "count": 1
+   }
+  ],
+  "top-up-valve": [
+   {
+    "name": "top-up-valve",
+    "count": 1
+   }
+  ],
+  "train-stop": [
+   {
+    "name": "train-stop",
+    "count": 1
+   }
+  ],
+  "transport-belt": [
+   {
+    "name": "transport-belt",
+    "count": 1
+   }
+  ],
+  "tree-plant": [
+   {
+    "name": "tree-seed",
+    "count": 1
+   }
+  ],
+  "turbo-loader": [
+   {
+    "name": "turbo-loader",
+    "count": 1
+   }
+  ],
+  "turbo-splitter": [
+   {
+    "name": "turbo-splitter",
+    "count": 1
+   }
+  ],
+  "turbo-transport-belt": [
+   {
+    "name": "turbo-transport-belt",
+    "count": 1
+   }
+  ],
+  "turbo-underground-belt": [
+   {
+    "name": "turbo-underground-belt",
+    "count": 1
+   }
+  ],
+  "underground-belt": [
+   {
+    "name": "underground-belt",
+    "count": 1
+   }
+  ],
+  "wooden-chest": [
+   {
+    "name": "wooden-chest",
+    "count": 1
+   }
+  ],
+  "yumako-tree": [
+   {
+    "name": "yumako-seed",
+    "count": 1
+   }
+  ]
+ },
+ "tiles": {
+  "artificial-jellynut-soil": {
+   "name": "artificial-jellynut-soil",
+   "count": 1
+  },
+  "artificial-yumako-soil": {
+   "name": "artificial-yumako-soil",
+   "count": 1
+  },
+  "concrete": {
+   "name": "concrete",
+   "count": 1
+  },
+  "foundation": {
+   "name": "foundation",
+   "count": 1
+  },
+  "hazard-concrete-left": {
+   "name": "hazard-concrete",
+   "count": 1
+  },
+  "ice-platform": {
+   "name": "ice-platform",
+   "count": 1
+  },
+  "landfill": {
+   "name": "landfill",
+   "count": 1
+  },
+  "overgrowth-jellynut-soil": {
+   "name": "overgrowth-jellynut-soil",
+   "count": 1
+  },
+  "overgrowth-yumako-soil": {
+   "name": "overgrowth-yumako-soil",
+   "count": 1
+  },
+  "refined-concrete": {
+   "name": "refined-concrete",
+   "count": 1
+  },
+  "refined-hazard-concrete-left": {
+   "name": "refined-hazard-concrete",
+   "count": 1
+  },
+  "space-platform-foundation": {
+   "name": "space-platform-foundation",
+   "count": 1
+  },
+  "stone-path": {
+   "name": "stone-brick",
+   "count": 1
+  }
+ }
+}

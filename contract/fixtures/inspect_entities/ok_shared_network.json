@@ -1,0 +1,67 @@
+{
+ "request": {
+  "player_index": 1,
+  "entities": [
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "name": "iron-chest",
+    "position": {
+     "x": 6,
+     "y": 2
+    }
+   }
+  ],
+  "include": [
+   "circuit"
+  ]
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "entities": [
+    {
+     "unit_number": 1,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 2,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 21,
+      "circuit_green": 21
+     }
+    },
+    {
+     "unit_number": 2,
+     "name": "iron-chest",
+     "type": "container",
+     "position": {
+      "x": 6,
+      "y": 2
+     },
+     "circuit": {
+      "circuit_red": 21,
+      "circuit_green": 21
+     }
+    }
+   ],
+   "networks": {
+    "21": {
+     "signals": {
+      "iron-plate": 100
+     }
+    }
+   },
+   "truncated": false,
+   "uncharted": false
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "data": {
+   "trains": [
+    {
+     "cargo": {
+      "copper-plate@rare": 5,
+      "iron-ore": 4000
+     },
+     "cargo_wagons": 2,
+     "fluid_wagons": 0,
+     "fluids": {
+      "water": 250.5
+     },
+     "id": 1,
+     "locomotives": 1,
+     "manual_mode": false,
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "schedule": {
+      "current": 2,
+      "stations": [
+       "Iron Pickup",
+       "Iron Drop",
+       "(rail)"
+      ]
+     },
+     "speed": 0,
+     "state": "wait_station",
+     "station": "Iron Drop"
+    },
+    {
+     "cargo_wagons": 1,
+     "fluid_wagons": 0,
+     "group": "copper",
+     "id": 2,
+     "locomotives": 1,
+     "manual_mode": false,
+     "path_end_stop": "Copper Drop",
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "schedule": {
+      "current": 2,
+      "stations": [
+       "Copper Pickup",
+       "Copper Drop"
+      ]
+     },
+     "speed": 0,
+     "state": "no_path"
+    },
+    {
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "id": 3,
+     "locomotives": 1,
+     "manual_mode": true,
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "speed": 0,
+     "state": "manual_control"
+    }
+   ],
+   "truncated": false
+  },
+  "ok": true,
+  "v": 2
+ }
+}

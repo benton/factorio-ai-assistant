@@ -1,0 +1,1 @@
+{"request": {"player_index": 1, "library_path": "1"}, "response": {"v": 2, "ok": true, "data": {"blueprint_string": "BOOK:pack", "source": {"path": "1", "names": ["B"], "checksum": "<any>"}}}}

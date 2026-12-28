@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="576" viewBox="0 0 144 144">
+<rect width="144" height="144" fill="#1f5f8b"/>
+<g stroke="#4c8fbd" stroke-width="1"><path d="M0 18H144M0 36H144M0 54H144M0 72H144M0 90H144M0 108H144M0 126H144M18 0V144M36 0V144M54 0V144M72 0V144M90 0V144M108 0V144M126 0V144"/></g>
+<rect x="3" y="3" width="138" height="138" fill="none" stroke="#d6ecfa" stroke-width="3"/>
+<g stroke="#14384f" stroke-width="3">
+<path d="M72 24V40" stroke="#f3f7fa" stroke-width="5"/><circle cx="72" cy="21" r="7" fill="#f59a23"/>
+<rect x="22" y="58" width="12" height="26" rx="4" fill="#c9d3da"/><rect x="110" y="58" width="12" height="26" rx="4" fill="#c9d3da"/>
+<rect x="32" y="38" width="80" height="62" rx="12" fill="#f3f7fa"/>
+<rect x="42" y="50" width="60" height="26" rx="9" fill="#14384f"/></g>
+<circle cx="58" cy="63" r="7" fill="#f59a23"/><circle cx="86" cy="63" r="7" fill="#f59a23"/>
+<path d="M72 92L50 82V102ZM72 92L94 82V102Z" fill="#14384f"/><circle cx="72" cy="92" r="5" fill="#f59a23"/>
+<g fill="none" stroke="#d6ecfa" stroke-width="2.5" stroke-dasharray="5 3"><rect x="20" y="112" width="18" height="18"/><rect x="48" y="112" width="18" height="18"/><rect x="77" y="112" width="18" height="18"/><rect x="105" y="112" width="18" height="18"/></g>
+</svg>

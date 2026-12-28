@@ -1,0 +1,2 @@
+# /etc/sudoers.d/factorio-ai-bot-deploy (mode 440)
+factorio-ai-bot-deploy ALL=(root) NOPASSWD: /usr/local/bin/factorio-ai-bot-release *

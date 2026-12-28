@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "allow": [], "placement_id": 3},
+ "response": {"v": 2, "ok": true, "data": {"removed": 2}}}

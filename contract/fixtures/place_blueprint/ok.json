@@ -1,0 +1,4 @@
+{"request": {"player_index": 1, "allow": [], "origin": {"x": -231.3, "y": -598.7},
+   "entities": [{"name": "transport-belt", "position": {"x": 0.5, "y": 0.5}, "direction": 4},
+                {"name": "transport-belt", "position": {"x": 1.5, "y": 0.5}, "direction": 4}]},
+ "response": {"v": 2, "ok": true, "data": {"placement_id": 1, "ghost_count": 2, "skipped": []}}}

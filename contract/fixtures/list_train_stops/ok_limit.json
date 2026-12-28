@@ -1,0 +1,43 @@
+{
+ "request": {
+  "limit": 2,
+  "player_index": 1
+ },
+ "response": {
+  "data": {
+   "stops": [
+    {
+     "backer_name": "Copper Drop",
+     "incoming": [],
+     "name": "train-stop",
+     "position": {
+      "x": 9,
+      "y": 5
+     },
+     "status": "disabled_by_control_behavior",
+     "trains_count": 0,
+     "trains_limit": 1,
+     "type": "train-stop",
+     "unit_number": 21
+    },
+    {
+     "backer_name": "Iron Drop",
+     "incoming": [],
+     "name": "train-stop",
+     "position": {
+      "x": 1,
+      "y": 5
+     },
+     "status": "working",
+     "trains_count": 0,
+     "trains_limit": 0,
+     "type": "train-stop",
+     "unit_number": 20
+    }
+   ],
+   "truncated": true
+  },
+  "ok": true,
+  "v": 2
+ }
+}

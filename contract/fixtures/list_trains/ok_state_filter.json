@@ -1,0 +1,37 @@
+{
+ "request": {
+  "player_index": 1,
+  "state": "no_path"
+ },
+ "response": {
+  "data": {
+   "trains": [
+    {
+     "cargo_wagons": 1,
+     "fluid_wagons": 0,
+     "group": "copper",
+     "id": 2,
+     "locomotives": 1,
+     "manual_mode": false,
+     "path_end_stop": "Copper Drop",
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "schedule": {
+      "current": 2,
+      "stations": [
+       "Copper Pickup",
+       "Copper Drop"
+      ]
+     },
+     "speed": 0,
+     "state": "no_path"
+    }
+   ],
+   "truncated": false
+  },
+  "ok": true,
+  "v": 2
+ }
+}

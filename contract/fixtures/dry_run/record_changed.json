@@ -1,0 +1,19 @@
+{
+ "request": {
+  "player_index": 1,
+  "origin": {
+   "x": 0,
+   "y": 0
+  },
+  "library_path": "1",
+  "expected_checksum": "deadbeef"
+ },
+ "response": {
+  "v": 2,
+  "ok": false,
+  "error": {
+   "code": "record_changed",
+   "message": "<any>"
+  }
+ }
+}

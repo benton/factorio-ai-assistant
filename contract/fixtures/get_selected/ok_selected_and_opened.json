@@ -1,0 +1,46 @@
+{
+ "request": {
+  "player_index": 1
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "position": {
+    "x": 3.5,
+    "y": 4.5
+   },
+   "surface": "nauvis",
+   "selected": {
+    "unit_number": 1,
+    "name": "inserter",
+    "type": "inserter",
+    "position": {
+     "x": 3.5,
+     "y": 4.5
+    },
+    "status": "working"
+   },
+   "opened": {
+    "unit_number": 2,
+    "name": "iron-chest",
+    "type": "container",
+    "position": {
+     "x": 6.5,
+     "y": 4.5
+    },
+    "inventories": {
+     "chest": {
+      "items": {
+       "iron-plate": 100
+      },
+      "slots": 16,
+      "free": 14,
+      "bar": 5
+     }
+    }
+   },
+   "networks": {}
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "request": {
+  "player_index": 1,
+  "allow": [],
+  "origin": {
+   "x": -231.3,
+   "y": -598.7
+  },
+  "library_path": "2"
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "placement_id": 1,
+   "ghost_count": 2,
+   "skipped": [],
+   "source": {
+    "path": "2",
+    "names": [
+     "Smelter"
+    ],
+    "checksum": "5c84fcd4"
+   }
+  }
+ }
+}

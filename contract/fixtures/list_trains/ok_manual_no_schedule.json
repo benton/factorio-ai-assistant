@@ -1,0 +1,28 @@
+{
+ "request": {
+  "player_index": 1,
+  "state": "manual_control"
+ },
+ "response": {
+  "data": {
+   "trains": [
+    {
+     "cargo_wagons": 0,
+     "fluid_wagons": 0,
+     "id": 3,
+     "locomotives": 1,
+     "manual_mode": true,
+     "position": {
+      "x": 10,
+      "y": 20
+     },
+     "speed": 0,
+     "state": "manual_control"
+    }
+   ],
+   "truncated": false
+  },
+  "ok": true,
+  "v": 2
+ }
+}

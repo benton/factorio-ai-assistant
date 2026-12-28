@@ -1,0 +1,2 @@
+{"request": {"player_index": 1, "allow": [], "entities": []},
+ "response": {"v": 2, "ok": false, "error": {"code": "bad_request", "message": "entities must hold 1..1000 targets"}}}

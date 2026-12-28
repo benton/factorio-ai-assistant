@@ -1,0 +1,28 @@
+{
+ "request": {
+  "depth": 1,
+  "known": {
+   "1": "54654dd5"
+  }
+ },
+ "response": {
+  "v": 2,
+  "ok": true,
+  "data": {
+   "root": {
+    "path": "",
+    "child_count": 1,
+    "partial": true,
+    "children": [
+     {
+      "path": "1",
+      "type": "book",
+      "label": "Outer",
+      "child_count": 2,
+      "partial": true
+     }
+    ]
+   }
+  }
+ }
+}
